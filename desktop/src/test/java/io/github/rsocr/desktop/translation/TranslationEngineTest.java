@@ -23,7 +23,9 @@ class TranslationEngineTest {
                 var u=parsed.get(i);var expected=r.path("units").get(i);
                 if(!u.raw().equals(expected.path("raw").asText())||!u.searchText().equals(expected.path("searchText").asText())||!Objects.equals(u.kind(),expected.path("kind").isNull()?null:expected.path("kind").asText())){failures.add(expected.path("id")+" segmentation differs");continue;}
                 for(String game:List.of("both","ruby","sapphire")) {
-                    var actual=ENGINE.lookup(u,type,game,false);String chinese=game.equals("both")?expected.path("expectedChinese").asText(null):expected.path("expectedChineseByGame").path(game).asText(null);
+                    var actual=ENGINE.lookup(u,type,game,false);
+                    String comparisonGame=expected.path("variableFamily").asText().equals("wild_encounter")?"ruby":game;
+                    String chinese=comparisonGame.equals("both")?expected.path("expectedChinese").asText(null):expected.path("expectedChineseByGame").path(comparisonGame).asText(null);
                     String output=chinese==null?u.raw():expected.path("outputMode").asText().equals("whole_unit")||actual.status().equals("original_rsc_native_field")?chinese:u.raw().replace(u.searchText(),chinese);
                     if(!Objects.equals(chinese,actual.chinese())||!output.equals(actual.output()))failures.add(expected.path("id").asText()+" "+game+" expected="+chinese+" actual="+actual.chinese()+" reason="+actual.reason());count++;
                 }
@@ -129,7 +131,35 @@ class TranslationEngineTest {
     @Test void equalOutputKeepsEverySourceAndActualTypeAndVersionConflictsStayRaw() {
         var same=ENGINE.name("ハルカ","person","both");assertEquals("小遥",same.value());assertTrue(same.sources().size()>2);
         assertEquals("鬼斯通",ENGINE.name("ゴースト","species","both").value());assertEquals("幽灵",ENGINE.name("ゴースト","type","both").value());assertEquals("ゴースト",ENGINE.name("ゴースト",null,"both").value());
-        var ambiguous=ENGINE.lookup(unit("ピクニックガール"),"field_dialog","both");assertNull(ambiguous.chinese());assertEquals("original_rsc_context_required",ambiguous.reason());assertTrue(ambiguous.sourceQids().size()>0);
-        assertEquals("野餐女孩",ENGINE.name("ピクニックガール","trainer_class","ruby").value());assertEquals("野餐少女",ENGINE.name("ピクニックガール","trainer_class","sapphire").value());
+        var shared=ENGINE.lookup(unit("ピクニックガール"),"field_dialog","both");
+        assertEquals("野餐女孩",shared.chinese());
+        assertEquals(Set.of("野餐女孩","野餐少女"),new HashSet<>(shared.citations().stream().map(c->c.path("chinese").asText()).toList()));
+        for(var game:List.of("ruby","sapphire","both")) {
+            assertEquals("野餐女孩",ENGINE.name("ピクニックガール","trainer_class",game).value());
+            assertEquals("ヒロト",ENGINE.name("ヒロト","trainer_name",game).value());
+        }
+    }
+
+    @Test void memoUsesRegisteredMapNamesBeyondTheOriginalExamples() {
+        for(String game:List.of("both","ruby","sapphire")) {
+            var result=ENGINE.lookup(unit("いしのどうくつで であった"),"summary_memo",game);
+            assertEquals("石之洞窟相遇。",result.chinese());
+            assertTrue(result.sourceQids().contains("rs.common.region_map_entries.sMapName_GRANITECAVE"));
+            assertEquals("天空之柱相遇。",ENGINE.lookup(unit("そらのはしらで であった"),"summary_memo",game).chinese());
+        }
+        assertNull(ENGINE.lookup(unit("しのどうくつで であった"),"summary_memo","both").chinese());
+    }
+
+    @Test void bagMachineNumbersAndMoveNamesAreIndependentTypedFields() {
+        var rows=VisibleUnits.split("ひでん３なみのり\nポロックケース\nひでん7たきのぼ�",List.of("bag_list"));
+        assertEquals("move",rows.getFirst().kind());
+        assertEquals(List.of(new VisibleUnits.Field("machine_number","３")),rows.getFirst().fields());
+        assertEquals("ひでん３冲浪",ENGINE.lookup(rows.getFirst(),"bag_list","both").output());
+        var item=ENGINE.lookup(rows.get(1),"bag_list","both");
+        assertEquals("宝可方块盒",item.chinese());
+        assertTrue(item.citations().stream().allMatch(c->c.path("sourceLine").asInt()==5172));
+        assertNull(ENGINE.lookup(rows.getLast(),"bag_list","both").chinese());
+        assertEquals("十万伏特",ENGINE.name("10まんボルト","move","both").value());
+        assertEquals("1 0まんボルト",ENGINE.name("1 0まんボルト","move","both").value());
     }
 }

@@ -58,7 +58,8 @@ def main():
     if set(frames)!=set(source_hashes):
         raise ValueError('Full development evaluation requires every inventoried original image.')
     fonts_path=ROOT/'src/main/resources/ocr/fonts.json'
-    glyphs=json.loads(fonts_path.read_text(encoding='utf-8'))['glyphs']
+    expanded_fonts=fonts_path.with_name('expanded-fonts.json')
+    glyphs=[g for source in (fonts_path,expanded_fonts) for g in json.loads(source.read_text(encoding='utf-8'))['glyphs']]
     ambiguous=set()
     pairs=[]
     for a,b in [('へ','ヘ'),('0','O')]:
@@ -68,7 +69,8 @@ def main():
         ambiguous.add(frozenset((a,b)))
         pairs.append(dict(characters=[a,b],font=3,rows=first[0]))
     equivalence_proposal=dict(status='development_proposal_not_frozen',
-        font_resource_sha256=hashlib.sha256(fonts_path.read_bytes()).hexdigest(),pairs=pairs,
+        font_resource_sha256=hashlib.sha256(fonts_path.read_bytes()).hexdigest(),
+        expanded_font_resource_sha256=hashlib.sha256(expanded_fonts.read_bytes()).hexdigest(),pairs=pairs,
         policy='Each changed codepoint must be an exact-distance font-3 observation retaining both candidates. Spaces, linebreaks, labels and all other codepoints remain strict.')
     predictions=[];assignments={};used=defaultdict(set)
     for r in ref['regions']:

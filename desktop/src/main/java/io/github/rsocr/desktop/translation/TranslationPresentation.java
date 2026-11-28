@@ -19,15 +19,25 @@ public final class TranslationPresentation {
                 if(at<0)continue;spans.add(new Span(run,at,at+run.raw().length()));cursor=at+run.raw().length();
             }
             var hidden=new HashSet<Run>();var blocks=new ArrayList<TextBlock>();
+            // A reviewed leading fragment belongs to a prior semantic unit.
+            // Reuse its row only when the current window has a translated unit.
+            int previousTailEnd=0;
+            if(r.units().size()>1&&p.key().equals("field_dialog")) {
+                var tail=r.units().getFirst();var next=r.units().get(1);
+                if("original_dialogue_previous_tail".equals(tail.reason())&&tail.unit().start()==0&&
+                    tail.unit().end()==next.unit().start()&&next.translated()&&tail.unit().raw().endsWith("\n"))
+                    previousTailEnd=tail.unit().end();
+            }
             for(var u:r.units())if(u.translated()) {
                 boolean whole=u.status().equals("original_rsc_native_field")||!u.output().equals(u.unit().raw().replace(u.unit().searchText(),u.chinese()));
                 int start=u.unit().start()+(whole?0:u.unit().raw().indexOf(u.unit().searchText())),end=whole?u.unit().end():start+u.unit().searchText().length();
-                var owned=spans.stream().filter(s->s.start>=start&&s.end<=end).toList();if(owned.isEmpty())continue;
+                int displayStart=previousTailEnd==start?0:start;
+                var owned=spans.stream().filter(s->s.start>=displayStart&&s.end<=end).toList();if(owned.isEmpty())continue;
                 double x=owned.stream().mapToDouble(s->s.run.x()).min().orElseThrow(),y=owned.stream().mapToDouble(s->s.run.y()).min().orElseThrow();
                 double bottom=owned.stream().mapToDouble(s->s.run.y()+s.run.height()).max().orElseThrow();
                 double right=p.clip().x()+p.clip().width()-2;
                 // Another field on the same observed row is a hard column boundary.
-                for(var s:spans)if((s.end<=start||s.start>=end)&&s.run.y()>=y&&s.run.y()<bottom&&s.run.x()>x)right=Math.min(right,s.run.x()-2);
+                for(var s:spans)if((s.end<=displayStart||s.start>=end)&&s.run.y()>=y&&s.run.y()<bottom&&s.run.x()>x)right=Math.min(right,s.run.x()-2);
                 if(right<=x)continue;for(var s:owned)hidden.add(s.run);
                 blocks.add(new TextBlock(new Box(x,y,right-x,Math.min(bottom,p.clip().y()+p.clip().height())-y),u.chinese()));
             }

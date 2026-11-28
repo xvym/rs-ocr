@@ -89,10 +89,14 @@ def main():
     chars[0xAF] = '・'
     chars[0xB7] = '円'
     chars.update({0xB1:'『', 0xB2:'』', 0xB3:'「', 0xB4:'」'})
-    glyphs = []
+    glyphs, extensions = [], []
     for font in (0,1,3,4):
         image = Image.open(SOURCE/f'graphics/fonts/font{font}_jpn.png')
         raw = locate(f'font{font}_jpn', encode(image,font))
+        # Direction symbols occupy the four slots following the Japanese font
+        # alphabet. The named codes in the US charmap use different slots.
+        directions = {0xF7:'↑', 0xF8:'↓', 0xF9:'←', 0xFA:'→'} if font == 3 else {}
+        font_chars = {**chars, **directions}
         # Decode the bytes read from the Japanese ROM, not screenshot bitmaps.
         tile_bytes = 8 if font in (0,1) else 32
 
@@ -102,7 +106,7 @@ def main():
                 return [[(row >> (7-x)) & 1 for x in range(8)] for row in b]
             return [[(b[y*4+x//2] >> ((x%2)*4)) & 15 for x in range(8)] for y in range(8)]
 
-        for code, text in sorted(chars.items()):
+        for code, text in sorted(font_chars.items()):
             if code >= (0xF0 if font == 0 else len(tile_map)//2):
                 continue
             if font == 0:
@@ -118,7 +122,8 @@ def main():
             rows = [sum((v == fg) << (7-x) for x,v in enumerate(row)) for row in pixels]
             if code and not any(rows):
                 continue
-            glyphs.append(dict(font=font, code=code, text=text, rows=rows))
+            output = extensions if code in directions else glyphs
+            output.append(dict(font=font, code=code, text=text, rows=rows))
     symbols=Image.open(SOURCE/'graphics/summary_screen/text.png')
     raw=bytearray()
     pixels=symbols.load()
@@ -134,16 +139,20 @@ def main():
         glyphs.append(dict(font=3,code=0x100+index,text=text,rows=rows))
     resource = dict(schema_version=1, glyphs=glyphs)
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    args.out.write_text(json.dumps(resource,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    args.out.write_text(json.dumps(resource,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\r\n')
+    expanded = args.out.with_name('expanded-fonts.json')
+    expanded.write_text(json.dumps(dict(schema_version=1,glyphs=extensions),ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
+    runtime_glyphs = glyphs + extensions
     equivalents={}
     for font in (3,4):
         groups=defaultdict(list)
-        for g in glyphs:
+        for g in runtime_glyphs:
             if g['font']==font and g['text'] not in groups[tuple(g['rows'])]:groups[tuple(g['rows'])].append(g['text'])
         equivalents[str(font)]=[tokens for rows,tokens in groups.items() if any(rows) and len(tokens)>1]
     report = dict(rom_sha256=EXPECTED, upstream_commit=SOURCE.name.removeprefix('pokeruby-'),
                   charmap_sha256=digest((SOURCE/'charmap.txt').read_bytes()),
-                  assets=sources, glyph_count=len(glyphs), identical_foreground_groups=equivalents,runtime_resource_sha256=digest(args.out.read_bytes()),
+                  assets=sources, glyph_count=len(runtime_glyphs), identical_foreground_groups=equivalents,runtime_resource_sha256=digest(args.out.read_bytes()),
+                  expanded_resource_sha256=digest(expanded.read_bytes()),
                   boundary='ROM-byte identity verifies shared assets and tile map; Unicode assignments are a development proposal pending independent review. No test transcriptions used.')
     out = ROOT/'reports/ocr-development/font-extraction.json'
     out.parent.mkdir(parents=True,exist_ok=True)

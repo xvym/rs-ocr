@@ -41,7 +41,7 @@ class SummaryMoveTranslationTest {
             var session=new TranslationSession(engine);session.configure(game,"");
             var result=session.translate(List.of(region)).regions().getFirst();
             assertEquals(region.rawOcr(),result.raw());
-            assertEquals(List.of("水","冲浪","超能力","冥想","冰","冰冻光束","水","水炮"),result.units().stream().filter(TranslationEngine.Result::translated).map(TranslationEngine.Result::chinese).toList());
+            assertEquals(List.of("已学会的招式","水","冲浪","超能力","冥想","冰","冰冻光束","水","水炮"),result.units().stream().filter(TranslationEngine.Result::translated).map(TranslationEngine.Result::chinese).toList());
             assertEquals(List.of("冲浪 PP15/15","冥想 PP20/20","冰冻光束 PP10/10","水炮 PP5/5"),result.units().stream().filter(r->"move".equals(r.unit().kind())).map(TranslationEngine.Result::output).toList());
             assertTrue(result.units().stream().filter(TranslationEngine.Result::translated).allMatch(r->!r.citations().isEmpty()));
         }
@@ -49,14 +49,15 @@ class SummaryMoveTranslationTest {
     private List<TranslationEngine.Result> lookup(String raw,String type) {
         return VisibleUnits.split(raw,List.of(type)).stream().map(u->engine.lookup(u,type,"both")).toList();
     }
-    @Test void unknownFieldsAndChangedPpDoNotBlockOtherColumnsOrEnableOtherPages() {
+    @Test void unknownFieldsAndChangedPpDoNotBlockOtherColumnsOrMixCategories() {
         var unknownMove=lookup("みず なみの� PP0/15","summary_battle_moves");
         assertEquals("水",unknownMove.getFirst().chinese());assertNull(unknownMove.get(1).chinese());assertEquals("なみの� PP0/15",unknownMove.get(1).output());
         var unknownType=lookup("� なみのり PP1/15","summary_battle_moves");
         assertNull(unknownType.getFirst().chinese());assertEquals("冲浪 PP1/15",unknownType.get(1).output());
         for(String raw:List.of("みず　なみのり　PP０／１５","みず なみのり PP1/15 extra","みず なみのり"))
             assertTrue(lookup(raw,"summary_battle_moves").stream().noneMatch(TranslationEngine.Result::translated));
-        assertTrue(lookup("みず なみのり PP15/15","summary_contest_moves").stream().noneMatch(TranslationEngine.Result::translated));
+        var contest=lookup("みず なみのり PP15/15","summary_contest_moves");
+        assertNull(contest.getFirst().chinese());assertEquals("冲浪 PP15/15",contest.getLast().output());
         var wrongKind=new VisibleUnits.Unit("みず",0,2,"みず","move",List.of());
         assertNull(engine.lookup(wrongKind,"summary_battle_moves","both").chinese());
     }
@@ -64,9 +65,11 @@ class SummaryMoveTranslationTest {
         var image=image();var region=moves(image);var presentation=new Presentation(json);
         var before=presentation.panels(List.of(region),image).getFirst();
         var after=new TranslationPresentation().apply(List.of(before),new TranslationSession(engine).translate(List.of(region))).getFirst();
-        assertEquals(8,after.translations().size());assertEquals(before.raw(),after.raw());assertEquals(before.selections(),after.selections());
-        for(var block:after.translations())assertTrue(block.box().x()+block.box().width()<=184);
-        assertEquals(before.runs().stream().filter(r->r.x()>=184).toList(),after.runs().stream().filter(r->r.x()>=184).toList());
+        assertEquals(9,after.translations().size());assertEquals(before.raw(),after.raw());assertEquals(before.selections(),after.selections());
+        assertEquals("已学会的招式",after.translations().getFirst().text());
+        for(var block:after.translations().subList(1,after.translations().size()))assertTrue(block.box().x()+block.box().width()<=184);
+        assertEquals(before.runs().stream().filter(r->r.x()>=184&&r.y()>=32).toList(),
+            after.runs().stream().filter(r->r.x()>=184&&r.y()>=32).toList());
         for(var block:after.translations())if(Set.of("水","超能力","冰").contains(block.text()))assertTrue(block.box().x()+block.box().width()<=120);
     }
 }

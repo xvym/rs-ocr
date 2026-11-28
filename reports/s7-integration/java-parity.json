@@ -1,6 +1,6 @@
 {
   "checks" : 2349,
-  "passed" : true,
+  "nameLookupDisabledForS6Parity" : true,
   "failures" : [ ],
-  "nameLookupDisabledForS6Parity" : true
+  "passed" : true
 }

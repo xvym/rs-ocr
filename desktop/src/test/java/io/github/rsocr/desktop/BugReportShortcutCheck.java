@@ -34,10 +34,14 @@ public final class BugReportShortcutCheck {
             if(app==null)throw new AssertionError("Missing application");
             if(step.get()==0) {
                 if(((ImageSession)get(app,"session")).view().phase()!=ImageSession.Phase.READY)return;
+                if((boolean)get(app,"savingBugReport"))return;
                 press(app);press(app);step.set(1);return;
             }
             if((boolean)get(app,"savingBugReport"))return;
-            List<Path> cases;try(var files=Files.list(root.resolve("bugreport"))){cases=files.sorted().toList();}
+            List<Path> savedReports;try(var files=Files.list(root.resolve("bugreport"))){savedReports=files.sorted().toList();}
+            // An untranslated fixture can already have produced an automatic case.
+            var cases=new ArrayList<Path>();
+            for(var report:savedReports)if(mapper.readTree(report.resolve("context.json").toFile()).path("trigger").asText().equals("manual"))cases.add(report);
             if(step.get()==1) {
                 if(cases.size()!=1)throw new AssertionError("Repeated F1 during save produced duplicate reports");first.set(cases.getFirst());
                 var input=ImageIO.read(Path.of(args[0]).toFile());var saved=ImageIO.read(first.get().resolve("original.png").toFile());

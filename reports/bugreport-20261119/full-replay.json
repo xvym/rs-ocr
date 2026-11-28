@@ -1,0 +1,4196 @@
+{
+  "resourceVersion" : "0f74f24adc694203a5a8d0692864424ad9a75531e7a94f2b5c46a5f87924663e",
+  "outcomes" : {
+    "partially_retained" : 8,
+    "retained" : 30,
+    "translated" : 152
+  },
+  "schemaVersion" : 2,
+  "verifiedTranslations" : [ {
+    "name" : "case-20261119-004918-461-3088700425882519154",
+    "mode" : "independent_frame",
+    "type" : "field_dialog",
+    "chinese" : "里面包含了\n怪力。",
+    "sourceQids" : [ "rs.common.strings.gOtherText_ContainsMove" ]
+  }, {
+    "name" : "case-20261119-004922-150-14536003457746636821",
+    "mode" : "independent_frame",
+    "type" : "field_dialog",
+    "chinese" : "要将怪力教授给\n宝可梦吗？",
+    "sourceQids" : [ "rs.common.strings.gOtherText_ContainsMove" ]
+  }, {
+    "name" : "case-20261119-004927-995-4925284290482866221",
+    "mode" : "independent_frame",
+    "type" : "party_recovery",
+    "chinese" : "巨沼怪想要学习\n怪力。",
+    "sourceQids" : [ "rs.common.strings.gOtherText_WantsToLearn" ]
+  }, {
+    "name" : "case-20261119-004930-731-9559689075784849733",
+    "mode" : "independent_frame",
+    "type" : "party_recovery",
+    "chinese" : "但是，巨沼怪最多只能\n学习四个招式。",
+    "sourceQids" : [ "rs.common.strings.gOtherText_WantsToLearn" ]
+  }, {
+    "name" : "case-20261119-004932-376-18387251182737282362",
+    "mode" : "independent_frame",
+    "type" : "party_recovery",
+    "chinese" : "为了学习怪力，\n要忘记其他的招式吗？",
+    "sourceQids" : [ "rs.common.strings.gOtherText_WantsToLearn" ]
+  }, {
+    "name" : "case-20261119-004934-740-13714488814904478733",
+    "mode" : "independent_frame",
+    "type" : "party_recovery",
+    "chinese" : "要忘记哪个招式呢？",
+    "sourceQids" : [ "rs.common.strings.gOtherText_WhichMoveToForget2", "rs.common.strings2.gOtherText_WhichMoveToForget" ]
+  }, {
+    "name" : "case-20261119-004947-066-4868153235537994972",
+    "mode" : "independent_frame",
+    "type" : "party_recovery",
+    "chinese" : "1，2，... ... ... 砰！",
+    "sourceQids" : [ "rs.common.strings.gOtherText_ForgetMove123_2" ]
+  }, {
+    "name" : "case-20261119-004948-915-12160876094432049620",
+    "mode" : "independent_frame",
+    "type" : "party_recovery",
+    "chinese" : "巨沼怪忘记了泥巴射击。",
+    "sourceQids" : [ "rs.common.strings.gOtherText_ForgetMove123_2" ]
+  }, {
+    "name" : "case-20261119-004950-319-2975347277337480645",
+    "mode" : "independent_frame",
+    "type" : "party_recovery",
+    "chinese" : "然后...",
+    "sourceQids" : [ "rs.common.strings.gOtherText_ForgetMove123_2" ]
+  }, {
+    "name" : "case-20261119-004951-916-15576377724167720936",
+    "mode" : "independent_frame",
+    "type" : "party_recovery",
+    "chinese" : "巨沼怪学会了\n怪力！",
+    "sourceQids" : [ "rs.common.strings.gOtherText_LearnedMove" ]
+  }, {
+    "name" : "case-20261119-005140-225-11231811396801338334",
+    "mode" : "independent_frame",
+    "type" : "field_dialog",
+    "chinese" : "我本来想把它埋在\n温泉旁的热沙子里来孵化。但这样\n好像还不够...",
+    "sourceQids" : [ "rs.script.LavaridgeTown.LavaridgeTown_Text_16C174" ]
+  }, {
+    "name" : "case-20261119-005140-380-3060674138258309010",
+    "mode" : "independent_frame",
+    "type" : "field_dialog",
+    "chinese" : "我本来想把它埋在\n温泉旁的热沙子里来孵化。但这样\n好像还不够...",
+    "sourceQids" : [ "rs.script.LavaridgeTown.LavaridgeTown_Text_16C174" ]
+  }, {
+    "name" : "case-20261119-005149-405-10931680276549876792",
+    "mode" : "recorded_predecessors",
+    "type" : "field_dialog",
+    "chinese" : "既然这样，那...",
+    "sourceQids" : [ "rs.script.LavaridgeTown.LavaridgeTown_Text_16C33C" ]
+  }, {
+    "name" : "case-20261119-005340-332-6047964440501290992",
+    "mode" : "independent_frame",
+    "type" : "field_dialog",
+    "chinese" : "想要为你得到的铁哑铃\n取个昵称吗？",
+    "sourceQids" : [ "rs.script.event_scripts.RustboroCity_DevonCorp_2F_Text_1A1102" ]
+  }, {
+    "name" : "case-20261119-005513-049-646242635655434078",
+    "mode" : "independent_frame",
+    "type" : "intro_dialog",
+    "chinese" : "“精灵宝可梦”...\n也就是宝可梦。",
+    "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_ThisIsPokemon" ]
+  }, {
+    "name" : "case-20261119-005520-981-11498952292298510406",
+    "mode" : "independent_frame",
+    "type" : "intro_dialog",
+    "chinese" : "人类与宝可梦共同生活",
+    "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_WorldInhabitedByPokemon" ]
+  }, {
+    "name" : "case-20261119-005528-107-13603754697411549301",
+    "mode" : "independent_frame",
+    "type" : "intro_dialog",
+    "chinese" : "那么，请问你是？",
+    "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_AndYouAre" ]
+  }, {
+    "name" : "case-20261119-005531-109-7495715069706102603",
+    "mode" : "independent_frame",
+    "type" : "intro_dialog",
+    "chinese" : "你是男孩子？\n还是女孩子呢？",
+    "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_AreYouBoyOrGirl" ]
+  }, {
+    "name" : "case-20261119-005533-555-4010806831131178033",
+    "mode" : "independent_frame",
+    "type" : "intro_dialog",
+    "chinese" : "好的。\n你叫什么名字？",
+    "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_WhatsYourName" ]
+  }, {
+    "name" : "case-20261119-005550-071-17755153198181033387",
+    "mode" : "independent_frame",
+    "type" : "intro_dialog",
+    "chinese" : "原来是Xv啊？",
+    "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_SoItsPlayer" ]
+  }, {
+    "name" : "case-20261119-005553-686-630752260936046670",
+    "mode" : "recorded_predecessors",
+    "type" : "intro_dialog",
+    "chinese" : "啊，原来是这样！",
+    "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_AhOkayYouArePlayer" ]
+  }, {
+    "name" : "case-20261119-005555-247-7836905222989179024",
+    "mode" : "recorded_predecessors",
+    "type" : "intro_dialog",
+    "chinese" : "你就是即将搬到我家乡\n未白镇的Xv吧！\n我明白了！",
+    "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_AhOkayYouArePlayer" ]
+  }, {
+    "name" : "case-20261119-005713-624-11630144864590177082",
+    "mode" : "independent_frame",
+    "type" : "pc_item_description",
+    "chinese" : "返回至上一级\n菜单。",
+    "sourceQids" : [ "rs.common.strings.gMenuText_GoBackToPrev" ]
+  }, {
+    "name" : "case-20261119-005833-255-7452658226357405021",
+    "mode" : "independent_frame",
+    "type" : "field_dialog",
+    "chinese" : "我...\n我从爸爸小田卷博士那里\n听说过你",
+    "sourceQids" : [ "rs.script.LittlerootTown_MaysHouse_2F.LittlerootTown_BrendansHouse_2F_Text_1733AF" ]
+  }, {
+    "name" : "case-20261119-010543-575-10779734695762735453",
+    "mode" : "recorded_predecessors",
+    "type" : "field_dialog",
+    "chinese" : "呀，你好，Xv！",
+    "sourceQids" : [ "rs.script.Route103.Route103_Text_16D5B6" ]
+  }, {
+    "name" : "case-20261119-011936-290-9047063570602263164",
+    "mode" : "recorded_predecessors",
+    "type" : "field_dialog",
+    "chinese" : "哦，不会吧，真的吗？",
+    "sourceQids" : [ "rs.script.mystery_event_club.PetalburgCity_PokemonCenter_1F_Text_1B1FA3" ]
+  }, {
+    "name" : "case-20261119-012016-864-7857455843259868808",
+    "mode" : "recorded_predecessors",
+    "type" : "field_dialog",
+    "chinese" : "欢迎再次光临。",
+    "sourceQids" : [ "rs.script.cable_club.OldaleTown_PokemonCenter_2F_Text_1A4B59" ]
+  }, {
+    "name" : "case-20261119-012026-303-5851493439468616627",
+    "mode" : "recorded_predecessors",
+    "type" : "field_dialog",
+    "chinese" : "欢迎再次光临。",
+    "sourceQids" : [ "rs.script.cable_club.OldaleTown_PokemonCenter_2F_Text_1A4B59" ]
+  }, {
+    "name" : "case-20261119-012119-970-9236918147198398011",
+    "mode" : "independent_frame",
+    "type" : "field_dialog",
+    "chinese" : "唉...",
+    "sourceQids" : [ "rs.script.PetalburgCity_House1.PetalburgCity_House1_Text_17BB4A" ]
+  }, {
+    "name" : "case-20261119-012211-044-1845600125550067629",
+    "mode" : "independent_frame",
+    "type" : "field_dialog",
+    "chinese" : "如果你带着中毒的宝可梦走动，\n它会因中毒流失体力直到倒下。\n带上一些解毒药吧。",
+    "sourceQids" : [ "rs.script.PetalburgCity_Mart.PetalburgCity_Mart_Text_17C0BC" ]
+  }, {
+    "name" : "case-20261119-012408-129-16195298700582204952",
+    "mode" : "independent_frame",
+    "type" : "battle_message",
+    "chinese" : "蛇纹熊，回来吧！",
+    "sourceQids" : [ "rs.common.battle_strings.BattleText_ComeBackSingle2" ]
+  }, {
+    "name" : "case-20261119-012453-130-8305811293428510711",
+    "mode" : "recorded_predecessors",
+    "type" : "field_dialog",
+    "chinese" : "爸爸：那么...",
+    "sourceQids" : [ "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A2A4" ]
+  } ],
+  "retainedReasons" : {
+    "invalid_or_unknown_input" : 1,
+    "native_title_correspondence_unverified" : 4,
+    "no_reviewed_visible_window" : 14,
+    "original_dialogue_player_required" : 1,
+    "original_dialogue_previous_tail" : 2,
+    "original_dialogue_scroll_context_required" : 3,
+    "original_dialogue_start_context_required" : 12,
+    "original_source_record_conflict" : 2
+  },
+  "scope" : "independent_saved_frames",
+  "cases" : [ {
+    "name" : "case-20261118-165548-060-5225768150937750577",
+    "status" : "partially_retained",
+    "translated" : 13,
+    "displayed" : 13,
+    "regions" : [ {
+      "type" : "summary_personal",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "パーソナル",
+        "chinese" : "个人资料",
+        "reason" : "reviewed_original_semantic_unit",
+        "sourceQids" : [ "native.label.personal" ]
+      }, {
+        "raw" : "おや/ハルカ IDNo58333",
+        "chinese" : "初训/",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_OriginalTrainer" ]
+      }, {
+        "raw" : "ハルカ",
+        "chinese" : "小遥",
+        "reason" : "complete_visible_name_original_lexicon",
+        "sourceQids" : [ "rs.common.trainers.gTrainers.529", "rs.common.trainers.gTrainers.530", "rs.common.trainers.gTrainers.531", "rs.common.trainers.gTrainers.532", "rs.common.trainers.gTrainers.533", "rs.common.trainers.gTrainers.534", "rs.common.trainers.gTrainers.535", "rs.common.trainers.gTrainers.536", "rs.common.trainers.gTrainers.537", "rs.common.trainers.gTrainers.664", "rs.common.trainers.gTrainers.665", "rs.common.trainers.gTrainers.666" ]
+      }, {
+        "raw" : "タイプ/",
+        "chinese" : "属性/",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_Type2" ]
+      }, {
+        "raw" : "みず",
+        "chinese" : "水",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.11" ]
+      }, {
+        "raw" : "じめん",
+        "chinese" : "地面",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.4" ]
+      } ]
+    }, {
+      "type" : "summary_ability",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "とくせい",
+        "chinese" : "特性",
+        "reason" : "reviewed_original_semantic_unit",
+        "sourceQids" : [ "native.label.ability" ]
+      }, {
+        "raw" : "げきりゅう",
+        "chinese" : "激流",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.ability_names.gAbilityNames.67" ]
+      }, {
+        "raw" : "ピンチに みずの いりょくが あがる",
+        "chinese" : "危机时提高水属性伤害。",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.ability_descriptions.gAbilityDescription_Torrent" ]
+      } ]
+    }, {
+      "type" : "summary_memo",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "トレーナーメモ",
+        "chinese" : null,
+        "reason" : "native_title_correspondence_unverified",
+        "sourceQids" : [ ]
+      }, {
+        "raw" : "がんばりや",
+        "chinese" : "勤奋",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.nature_names.NatureName_Hardy" ]
+      }, {
+        "raw" : "なせいかく",
+        "chinese" : "性格，",
+        "reason" : "reviewed_original_semantic_unit",
+        "sourceQids" : [ "rs.common.strings2.gOtherText_Nature" ]
+      }, {
+        "raw" : "Lv5のとき",
+        "chinese" : "Lv5,",
+        "reason" : "reviewed_original_native_printing",
+        "sourceQids" : [ ]
+      }, {
+        "raw" : "101ばん どうろで であった",
+        "chinese" : "101号道路相遇。",
+        "reason" : "reviewed_original_native_printing",
+        "sourceQids" : [ "rs.common.strings2.gOtherText_Met", "rs.common.region_map_entries.sMapName_ROUTE101" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165550-503-10013204069036788800",
+    "status" : "partially_retained",
+    "translated" : 13,
+    "displayed" : 13,
+    "regions" : [ {
+      "type" : "summary_personal",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "パーソナル",
+        "chinese" : "个人资料",
+        "reason" : "reviewed_original_semantic_unit",
+        "sourceQids" : [ "native.label.personal" ]
+      }, {
+        "raw" : "おや/ハルカ IDNo58333",
+        "chinese" : "初训/",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_OriginalTrainer" ]
+      }, {
+        "raw" : "ハルカ",
+        "chinese" : "小遥",
+        "reason" : "complete_visible_name_original_lexicon",
+        "sourceQids" : [ "rs.common.trainers.gTrainers.529", "rs.common.trainers.gTrainers.530", "rs.common.trainers.gTrainers.531", "rs.common.trainers.gTrainers.532", "rs.common.trainers.gTrainers.533", "rs.common.trainers.gTrainers.534", "rs.common.trainers.gTrainers.535", "rs.common.trainers.gTrainers.536", "rs.common.trainers.gTrainers.537", "rs.common.trainers.gTrainers.664", "rs.common.trainers.gTrainers.665", "rs.common.trainers.gTrainers.666" ]
+      }, {
+        "raw" : "タイプ/",
+        "chinese" : "属性/",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_Type2" ]
+      }, {
+        "raw" : "はがね",
+        "chinese" : "钢",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.8" ]
+      }, {
+        "raw" : "いわ",
+        "chinese" : "岩石",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.5" ]
+      } ]
+    }, {
+      "type" : "summary_ability",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "とくせい",
+        "chinese" : "特性",
+        "reason" : "reviewed_original_semantic_unit",
+        "sourceQids" : [ "native.label.ability" ]
+      }, {
+        "raw" : "いしあたま",
+        "chinese" : "坚硬脑袋",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.ability_names.gAbilityNames.69" ]
+      }, {
+        "raw" : "ぶつかっても はんどうを うけない",
+        "chinese" : "防止受反作用力的伤害。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.ability_descriptions.gAbilityDescription_RockHead" ]
+      } ]
+    }, {
+      "type" : "summary_memo",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "トレーナーメモ",
+        "chinese" : null,
+        "reason" : "native_title_correspondence_unverified",
+        "sourceQids" : [ ]
+      }, {
+        "raw" : "さみしがり",
+        "chinese" : "怕寂寞",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.nature_names.NatureName_Lonely" ]
+      }, {
+        "raw" : "なせいかく",
+        "chinese" : "性格，",
+        "reason" : "reviewed_original_semantic_unit",
+        "sourceQids" : [ "rs.common.strings2.gOtherText_Nature" ]
+      }, {
+        "raw" : "Lv12のとき",
+        "chinese" : "Lv12,",
+        "reason" : "reviewed_original_native_printing",
+        "sourceQids" : [ ]
+      }, {
+        "raw" : "いしのどうくつで であった",
+        "chinese" : "石之洞窟相遇。",
+        "reason" : "reviewed_original_native_printing",
+        "sourceQids" : [ "rs.common.strings2.gOtherText_Met", "rs.common.region_map_entries.sMapName_GRANITECAVE" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165556-221-11555592070654814565",
+    "status" : "partially_retained",
+    "translated" : 12,
+    "displayed" : 12,
+    "regions" : [ {
+      "type" : "summary_personal",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "パーソナル",
+        "chinese" : "个人资料",
+        "reason" : "reviewed_original_semantic_unit",
+        "sourceQids" : [ "native.label.personal" ]
+      }, {
+        "raw" : "おや/ハルカ IDNo58333",
+        "chinese" : "初训/",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_OriginalTrainer" ]
+      }, {
+        "raw" : "ハルカ",
+        "chinese" : "小遥",
+        "reason" : "complete_visible_name_original_lexicon",
+        "sourceQids" : [ "rs.common.trainers.gTrainers.529", "rs.common.trainers.gTrainers.530", "rs.common.trainers.gTrainers.531", "rs.common.trainers.gTrainers.532", "rs.common.trainers.gTrainers.533", "rs.common.trainers.gTrainers.534", "rs.common.trainers.gTrainers.535", "rs.common.trainers.gTrainers.536", "rs.common.trainers.gTrainers.537", "rs.common.trainers.gTrainers.664", "rs.common.trainers.gTrainers.665", "rs.common.trainers.gTrainers.666" ]
+      }, {
+        "raw" : "タイプ/",
+        "chinese" : "属性/",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_Type2" ]
+      }, {
+        "raw" : "みず",
+        "chinese" : "水",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.11" ]
+      } ]
+    }, {
+      "type" : "summary_ability",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "とくせい",
+        "chinese" : "特性",
+        "reason" : "reviewed_original_semantic_unit",
+        "sourceQids" : [ "native.label.ability" ]
+      }, {
+        "raw" : "あめふらし",
+        "chinese" : "降雨",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.ability_names.gAbilityNames.2" ]
+      }, {
+        "raw" : "せんとうに でると あめを ふらす",
+        "chinese" : "出场时降下雨。",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.ability_descriptions.gAbilityDescription_Drizzle" ]
+      } ]
+    }, {
+      "type" : "summary_memo",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "トレーナーメモ",
+        "chinese" : null,
+        "reason" : "native_title_correspondence_unverified",
+        "sourceQids" : [ ]
+      }, {
+        "raw" : "むじゃき",
+        "chinese" : "天真",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.nature_names.NatureName_Naive" ]
+      }, {
+        "raw" : "なせいかく",
+        "chinese" : "性格，",
+        "reason" : "reviewed_original_semantic_unit",
+        "sourceQids" : [ "rs.common.strings2.gOtherText_Nature" ]
+      }, {
+        "raw" : "Lv45のとき",
+        "chinese" : "Lv45,",
+        "reason" : "reviewed_original_native_printing",
+        "sourceQids" : [ ]
+      }, {
+        "raw" : "めざめのほこらで であった",
+        "chinese" : "觉醒神殿相遇。",
+        "reason" : "reviewed_original_native_printing",
+        "sourceQids" : [ "rs.common.strings2.gOtherText_Met", "rs.common.region_map_entries.sMapName_CAVEOFORIGIN" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165557-601-2357163126530084291",
+    "status" : "partially_retained",
+    "translated" : 13,
+    "displayed" : 13,
+    "regions" : [ {
+      "type" : "summary_personal",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "パーソナル",
+        "chinese" : "个人资料",
+        "reason" : "reviewed_original_semantic_unit",
+        "sourceQids" : [ "native.label.personal" ]
+      }, {
+        "raw" : "おや/ハルカ IDNo58333",
+        "chinese" : "初训/",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_OriginalTrainer" ]
+      }, {
+        "raw" : "ハルカ",
+        "chinese" : "小遥",
+        "reason" : "complete_visible_name_original_lexicon",
+        "sourceQids" : [ "rs.common.trainers.gTrainers.529", "rs.common.trainers.gTrainers.530", "rs.common.trainers.gTrainers.531", "rs.common.trainers.gTrainers.532", "rs.common.trainers.gTrainers.533", "rs.common.trainers.gTrainers.534", "rs.common.trainers.gTrainers.535", "rs.common.trainers.gTrainers.536", "rs.common.trainers.gTrainers.537", "rs.common.trainers.gTrainers.664", "rs.common.trainers.gTrainers.665", "rs.common.trainers.gTrainers.666" ]
+      }, {
+        "raw" : "タイプ/",
+        "chinese" : "属性/",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_Type2" ]
+      }, {
+        "raw" : "ドラゴン",
+        "chinese" : "龙",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.16", "rs.common.pokedex_entries.gPokedexEntries.116", "rs.common.pokedex_entries.gPokedexEntries.117", "rs.common.pokedex_entries.gPokedexEntries.147", "rs.common.pokedex_entries.gPokedexEntries.148", "rs.common.pokedex_entries.gPokedexEntries.149", "rs.common.pokedex_entries.gPokedexEntries.230", "rs.common.pokedex_entries.gPokedexEntries.373" ]
+      }, {
+        "raw" : "ひこう",
+        "chinese" : "飞行",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.2" ]
+      } ]
+    }, {
+      "type" : "summary_ability",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "とくせい",
+        "chinese" : "特性",
+        "reason" : "reviewed_original_semantic_unit",
+        "sourceQids" : [ "native.label.ability" ]
+      }, {
+        "raw" : "エアロック",
+        "chinese" : "气闸",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.ability_names.gAbilityNames.77" ]
+      }, {
+        "raw" : "てんきの えいきょうが なくなる",
+        "chinese" : "所有天气的影响都会消失。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.ability_descriptions.gAbilityDescription_AirLock" ]
+      } ]
+    }, {
+      "type" : "summary_memo",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "トレーナーメモ",
+        "chinese" : null,
+        "reason" : "native_title_correspondence_unverified",
+        "sourceQids" : [ ]
+      }, {
+        "raw" : "てれや",
+        "chinese" : "害羞",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.nature_names.NatureName_Bashful" ]
+      }, {
+        "raw" : "なせいかく",
+        "chinese" : "性格，",
+        "reason" : "reviewed_original_semantic_unit",
+        "sourceQids" : [ "rs.common.strings2.gOtherText_Nature" ]
+      }, {
+        "raw" : "Lv70のとき",
+        "chinese" : "Lv70,",
+        "reason" : "reviewed_original_native_printing",
+        "sourceQids" : [ ]
+      }, {
+        "raw" : "そらのはしらで であった",
+        "chinese" : "天空之柱相遇。",
+        "reason" : "reviewed_original_native_printing",
+        "sourceQids" : [ "rs.common.strings2.gOtherText_Met", "rs.common.region_map_entries.sMapName_SKYPILLAR" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165611-571-85388700666036928",
+    "status" : "translated",
+    "translated" : 12,
+    "displayed" : 12,
+    "regions" : [ {
+      "type" : "summary_battle_moves",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "おぼえているわざ",
+        "chinese" : "已学会的招式",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.move_descriptions.MoveDescription_Assist" ]
+      }, {
+        "raw" : "ひこう",
+        "chinese" : "飞行",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.2" ]
+      }, {
+        "raw" : "そらをとぶ PP15/15",
+        "chinese" : "飞翔",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.19" ]
+      }, {
+        "raw" : "エスパー",
+        "chinese" : "超能力",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.14" ]
+      }, {
+        "raw" : "ねむる PP10/10",
+        "chinese" : "睡觉",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.156" ]
+      }, {
+        "raw" : "ノーマル",
+        "chinese" : "一般",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.0" ]
+      }, {
+        "raw" : "しんそく PP5/5",
+        "chinese" : "神速",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.245" ]
+      }, {
+        "raw" : "ドラゴン",
+        "chinese" : "龙",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.16", "rs.common.pokedex_entries.gPokedexEntries.116", "rs.common.pokedex_entries.gPokedexEntries.117", "rs.common.pokedex_entries.gPokedexEntries.147", "rs.common.pokedex_entries.gPokedexEntries.148", "rs.common.pokedex_entries.gPokedexEntries.149", "rs.common.pokedex_entries.gPokedexEntries.230", "rs.common.pokedex_entries.gPokedexEntries.373" ]
+      }, {
+        "raw" : "げきりん PP15/15",
+        "chinese" : "逆鳞",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.200" ]
+      }, {
+        "raw" : "もどる",
+        "chinese" : "退出",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.strings.gOtherText_Exit" ]
+      } ]
+    }, {
+      "type" : "summary_move_description",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "せつめい",
+        "chinese" : "信息",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.strings.OtherText_Info2" ]
+      }, {
+        "raw" : "2ー3ターンのあいだ あばれつづける\nあばれたあとは こんらんしてしまう",
+        "chinese" : "在2-3回合内乱打一气，\n然后自己陷入混乱。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.move_descriptions.MoveDescription_Outrage" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165624-589-9759742138761542972",
+    "status" : "translated",
+    "translated" : 10,
+    "displayed" : 10,
+    "regions" : [ {
+      "type" : "summary_battle_moves",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "おぼえているわざ",
+        "chinese" : "已学会的招式",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.move_descriptions.MoveDescription_Assist" ]
+      }, {
+        "raw" : "でんき",
+        "chinese" : "电",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.13" ]
+      }, {
+        "raw" : "10まんボルト PP15/15",
+        "chinese" : "十万伏特",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.85" ]
+      }, {
+        "raw" : "でんき",
+        "chinese" : "电",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.13" ]
+      }, {
+        "raw" : "スパーク PP20/20",
+        "chinese" : "电光",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.209" ]
+      }, {
+        "raw" : "でんき",
+        "chinese" : "电",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.13" ]
+      }, {
+        "raw" : "かみなり PP10/10",
+        "chinese" : "打雷",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.87" ]
+      }, {
+        "raw" : "あく",
+        "chinese" : "恶",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.type_names.gTypeNames.17" ]
+      }, {
+        "raw" : "かみつく PP25/25",
+        "chinese" : "咬住",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.44" ]
+      } ]
+    }, {
+      "type" : "summary_move_description",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "せつめい",
+        "chinese" : "信息",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.strings.OtherText_Info2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165632-786-10820320869051450540",
+    "status" : "translated",
+    "translated" : 10,
+    "displayed" : 10,
+    "regions" : [ {
+      "type" : "summary_contest_moves",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "おぼえているわざ",
+        "chinese" : "已学会的招式",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.move_descriptions.MoveDescription_Assist" ]
+      }, {
+        "raw" : "かっこよさ",
+        "chinese" : "帅气",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.contest.ContestString_Coolness" ]
+      }, {
+        "raw" : "10まんボルト PP15/15",
+        "chinese" : "十万伏特",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.85" ]
+      }, {
+        "raw" : "かっこよさ",
+        "chinese" : "帅气",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.contest.ContestString_Coolness" ]
+      }, {
+        "raw" : "スパーク PP20/20",
+        "chinese" : "电光",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.209" ]
+      }, {
+        "raw" : "かっこよさ",
+        "chinese" : "帅气",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.contest.ContestString_Coolness" ]
+      }, {
+        "raw" : "かみなり PP10/10",
+        "chinese" : "打雷",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.87" ]
+      }, {
+        "raw" : "たくましさ",
+        "chinese" : "强壮",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.contest.ContestString_Toughness" ]
+      }, {
+        "raw" : "かみつく PP25/25",
+        "chinese" : "咬住",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.44" ]
+      } ]
+    }, {
+      "type" : "summary_contest_description",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "せつめい",
+        "chinese" : "信息",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.strings.OtherText_Info2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165637-325-11523773108437663545",
+    "status" : "translated",
+    "translated" : 10,
+    "displayed" : 10,
+    "regions" : [ {
+      "type" : "summary_contest_moves",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "おぼえているわざ",
+        "chinese" : "已学会的招式",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.move_descriptions.MoveDescription_Assist" ]
+      }, {
+        "raw" : "かしこさ",
+        "chinese" : "聪明",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.contest.ContestString_Smartness" ]
+      }, {
+        "raw" : "そらをとぶ PP15/15",
+        "chinese" : "飞翔",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.19" ]
+      }, {
+        "raw" : "かわいさ",
+        "chinese" : "可爱",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.contest.ContestString_Cuteness" ]
+      }, {
+        "raw" : "ねむる PP10/10",
+        "chinese" : "睡觉",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.156" ]
+      }, {
+        "raw" : "かっこよさ",
+        "chinese" : "帅气",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.contest.ContestString_Coolness" ]
+      }, {
+        "raw" : "しんそく PP5/5",
+        "chinese" : "神速",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.245" ]
+      }, {
+        "raw" : "かっこよさ",
+        "chinese" : "帅气",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.contest.ContestString_Coolness" ]
+      }, {
+        "raw" : "げきりん PP15/15",
+        "chinese" : "逆鳞",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.200" ]
+      } ]
+    }, {
+      "type" : "summary_contest_description",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "せつめい",
+        "chinese" : "信息",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.strings.OtherText_Info2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165643-323-10422619982168707544",
+    "status" : "translated",
+    "translated" : 5,
+    "displayed" : 5,
+    "regions" : [ {
+      "type" : "party_short_prompt",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ライボルトを どうする？",
+        "chinese" : "要对雷电兽做什么呢？",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.common.strings.OtherText_DoWhat" ]
+      } ]
+    }, {
+      "type" : "party_field_action",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "つよさをみる",
+        "chinese" : "摘要",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.OtherText_Summary" ]
+      }, {
+        "raw" : "ならびかえ",
+        "chinese" : "替换",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.OtherText_Switch2" ]
+      }, {
+        "raw" : "もちもの",
+        "chinese" : "道具",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.OtherText_Item" ]
+      }, {
+        "raw" : "やめる",
+        "chinese" : "取消",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_CancelNoTerminator" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165652-931-14259771538831123564",
+    "status" : "translated",
+    "translated" : 5,
+    "displayed" : 5,
+    "regions" : [ {
+      "type" : "party_short_prompt",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ボスゴドラを どうする？",
+        "chinese" : "要对波士可多拉做什么呢？",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.common.strings.OtherText_DoWhat" ]
+      } ]
+    }, {
+      "type" : "party_field_action",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "つよさをみる",
+        "chinese" : "摘要",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.OtherText_Summary" ]
+      }, {
+        "raw" : "ならびかえ",
+        "chinese" : "替换",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.OtherText_Switch2" ]
+      }, {
+        "raw" : "もちもの",
+        "chinese" : "道具",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.OtherText_Item" ]
+      }, {
+        "raw" : "やめる",
+        "chinese" : "取消",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_CancelNoTerminator" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165725-393-4124006820956966998",
+    "status" : "translated",
+    "translated" : 10,
+    "displayed" : 10,
+    "regions" : [ {
+      "type" : "bag_category",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "わざマシン",
+        "chinese" : "招式学习器",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.OtherText_TMsHMs" ]
+      } ]
+    }, {
+      "type" : "bag_list",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ひでん2そらをとぶ",
+        "chinese" : "飞翔",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.19" ]
+      }, {
+        "raw" : "ひでん3なみのり",
+        "chinese" : "冲浪",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.57" ]
+      }, {
+        "raw" : "ひでん4かいりき",
+        "chinese" : "怪力",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.70", "rs.common.pokedex_entries.gPokedexEntries.66", "rs.common.pokedex_entries.gPokedexEntries.67", "rs.common.pokedex_entries.gPokedexEntries.68" ]
+      }, {
+        "raw" : "ひでん5フラッシュ",
+        "chinese" : "闪光",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.148" ]
+      }, {
+        "raw" : "ひでん6いわくだき",
+        "chinese" : "碎岩",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.249" ]
+      }, {
+        "raw" : "ひでん7たきのぼり",
+        "chinese" : "攀瀑",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.127" ]
+      }, {
+        "raw" : "ひでん8ダイビング",
+        "chinese" : "潜水",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.291" ]
+      }, {
+        "raw" : "バッグをとじる",
+        "chinese" : "合上包包",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_CloseBag" ]
+      } ]
+    }, {
+      "type" : "bag_description",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "たきを さかのぼるような\nいきおいで てきに\nとっしんする",
+        "chinese" : "用足以攀瀑的\n强大力量\n扑向对手。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.item_descriptions.gItemDescription_HM07" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165738-603-7055462245971537604",
+    "status" : "translated",
+    "translated" : 10,
+    "displayed" : 10,
+    "regions" : [ {
+      "type" : "bag_category",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "たいせつなもの",
+        "chinese" : "重要物品",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.OtherText_KeyItems" ]
+      } ]
+    }, {
+      "type" : "bag_list",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "はいぶくろ",
+        "chinese" : "集灰袋",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.items.gItems.270" ]
+      }, {
+        "raw" : "ゴーゴーゴーグル",
+        "chinese" : "GOGO护目镜",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.items.gItems.279" ]
+      }, {
+        "raw" : "ツメのカセキ",
+        "chinese" : "爪子化石",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.items.gItems.287" ]
+      }, {
+        "raw" : "ちかのカギ",
+        "chinese" : "地下钥匙",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.items.gItems.271" ]
+      }, {
+        "raw" : "いいつりざお",
+        "chinese" : "好钓竿",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.items.gItems.263" ]
+      }, {
+        "raw" : "デボンスコープ",
+        "chinese" : "得文侦测镜",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.items.gItems.288" ]
+      }, {
+        "raw" : "ポロックケース",
+        "chinese" : "宝可方块盒",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.273" ]
+      }, {
+        "raw" : "あいいろのたま",
+        "chinese" : "靛蓝色宝珠",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.277" ]
+      } ]
+    }, {
+      "type" : "bag_description",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "きのみブレンダーで\nつくった ポロックを\nほぞんする いれもの",
+        "chinese" : "可以用来放置用树\n果混合器制造的宝\n可方块的盒子。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.item_descriptions.gItemDescription_PokeblockCase" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165745-756-13353923668750846579",
+    "status" : "translated",
+    "translated" : 8,
+    "displayed" : 8,
+    "regions" : [ {
+      "type" : "block_title",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ポロックケース",
+        "chinese" : "宝可方块盒",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.items.gItems.273" ]
+      } ]
+    }, {
+      "type" : "block_list",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ケースをしまう",
+        "chinese" : "收起盒子",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gContestStatsText_StowCase" ]
+      } ]
+    }, {
+      "type" : "block_flavors",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "からい",
+        "chinese" : "辣味",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gContestStatsText_Spicy" ]
+      }, {
+        "raw" : "にがい",
+        "chinese" : "苦味",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gContestStatsText_Bitter" ]
+      }, {
+        "raw" : "しぶい",
+        "chinese" : "涩味",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gContestStatsText_Dry" ]
+      }, {
+        "raw" : "すっぱい",
+        "chinese" : "酸味",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gContestStatsText_Sour" ]
+      }, {
+        "raw" : "あまい",
+        "chinese" : "甜味",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gContestStatsText_Sweet" ]
+      }, {
+        "raw" : "なめらかさ",
+        "chinese" : "细腻度",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings2.gOtherText_BlockFeelIs" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165806-351-17958694099301846659",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ハルカは\nモンスターボールを しらべた！",
+        "chinese" : "小遥查看了精灵球。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DD12" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165808-026-652347930354036888",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "なかには ポケモンの\nダンバルが はいっている！",
+        "chinese" : "里面装着宝可梦\n铁哑铃。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DD12" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165809-802-12156087239426866039",
+    "status" : "translated",
+    "translated" : 3,
+    "displayed" : 3,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "モンスターボールを もって いきますか？",
+        "chinese" : "要带走这个精灵球吗？",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DD12" ]
+      } ]
+    }, {
+      "type" : "field_dialog_choice",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "はい",
+        "chinese" : "是",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_Yes" ]
+      }, {
+        "raw" : "いいえ",
+        "chinese" : "否",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_No" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165822-824-4873366152373676374",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "てがみが ある！",
+        "chinese" : "这里有一封信。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DDC2", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DF1A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165824-119-6437753421666470476",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "‥‥ ‥‥ ‥‥ ‥‥",
+        "chinese" : null,
+        "reason" : "original_dialogue_start_context_required",
+        "sourceQids" : [ "rs.script.MauvilleCity.MauvilleCity_Text_165F38", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DDC2", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DF1A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165825-249-5431125537643494547",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ハルカちゃんへ",
+        "chinese" : null,
+        "reason" : "original_dialogue_start_context_required",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DDC2", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DF1A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165826-737-1458937137212429866",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ボクは おもうことが あって\nしばらく しゅぎょうを つづける",
+        "chinese" : "我决定进行一段自我发现的探索，\n并在旅途中磨炼。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DDC2", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DF1A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165827-854-3672803596453059894",
+    "status" : "translated",
+    "translated" : 2,
+    "displayed" : 2,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "しばらく しゅぎょうを つづける",
+        "chinese" : "我决定进行一段自我发现的探索，\n并在旅途中磨炼。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DDC2", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DF1A" ]
+      }, {
+        "raw" : "とうぶん いえに かえらない",
+        "chinese" : "我要有段时间不回家了。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DDC2", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DF1A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165828-957-7655505069340399253",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "そこで おねがいだ",
+        "chinese" : "我有件事想拜托你。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DDC2", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DF1A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165830-338-1580077812217044027",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "つくえの うえにある\nモンスターボールを うけとって ほしい",
+        "chinese" : "收下桌上的精灵球。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DDC2", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DF1A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165831-863-6680139728276891324",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "なかに いるのは ダンバルといって\nボクの おきにいりの ポケモンだから",
+        "chinese" : "里面有一只铁哑铃，\n是我最喜欢的宝可梦。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DDC2", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DF1A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165833-015-18143674795471023402",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "よろしく たのむよ",
+        "chinese" : "铁哑铃就拜托你了。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DDC2", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DF1A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165834-406-16738470125159159535",
+    "status" : "translated",
+    "translated" : 2,
+    "displayed" : 2,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "では また いつか あおう！",
+        "chinese" : "希望有朝一日我们能再会。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DDC2", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DF1A" ]
+      }, {
+        "raw" : "ツワブキ ダイゴより",
+        "chinese" : "兹伏奇·大吾",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DDC2", "rs.script.MossdeepCity_StevensHouse.MossdeepCity_StevensHouse_Text_18DF1A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165851-938-6558502359074861321",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "フウ ラン にんてい トレーナー！\nハルカ",
+        "chinese" : "小枫与小南认可的训练家：\n小遥",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.MossdeepCity_Gym.MossdeepCity_Gym_Text_18D424" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165922-216-2890628922458219321",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "かざんの かこう という\nわっかに かこまれた まるい よぞら",
+        "chinese" : "火山口造就的圆形夜空...",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity.SootopolisCity_Text_16A614" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165923-690-7630683768875625635",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "その なかでは たくさんの ほしが\nいきている みたいに またたくの‥‥",
+        "chinese" : "在那一轮夜空中，\n星星在一闪一闪地眨着眼睛，\n仿佛有生命一般...",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity.SootopolisCity_Text_16A614" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165924-794-4005460828259066203",
+    "status" : "translated",
+    "translated" : 2,
+    "displayed" : 2,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "いきている みたいに またたくの‥‥",
+        "chinese" : "在那一轮夜空中，\n星星在一闪一闪地眨着眼睛，\n仿佛有生命一般...",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity.SootopolisCity_Text_16A614" ]
+      }, {
+        "raw" : "わたしが いちばん すきな けしき",
+        "chinese" : "这是我最喜欢的景色。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity.SootopolisCity_Text_16A614" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165932-116-4348608929194754494",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "きみ ドジョッチって ポケモン しってる？\nルネでは めったに みられないん だけどね",
+        "chinese" : "你知道宝可梦泥泥鳅吗？\n在琉璃市很少见到它。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House8.SootopolisCity_House8_Text_190431" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165933-795-13644754918826200757",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "わし おおきな ドジョッチが\nめちゃめちゃ だいすき なのよ！",
+        "chinese" : "我超爱，我是说\n超爱，大泥泥鳅！",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House8.SootopolisCity_House8_Text_190431" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165935-383-14131604961587265439",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "アニキは キノココの ほうが\nおおきいって いうんだけど",
+        "chinese" : "我哥哥说蘑蘑菇更大。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House8.SootopolisCity_House8_Text_190431" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165937-759-14460848837042987777",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ドジョッチの ほうが\nおおきいに きまってる よね！",
+        "chinese" : "但那不对！大家都知道\n泥泥鳅要大得多。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House8.SootopolisCity_House8_Text_190431" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165939-511-9707185852522891684",
+    "status" : "translated",
+    "translated" : 2,
+    "displayed" : 2,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ん？ きみ ドジョッチ もってるの？",
+        "chinese" : "嗯？你有泥泥鳅吗？",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House8.SootopolisCity_House8_Text_190431" ]
+      }, {
+        "raw" : "ちょ ちょ ちょっと‥‥",
+        "chinese" : "请、请给我看看！",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House8.SootopolisCity_House8_Text_190431" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165940-544-1625072740289383649",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ちょ ちょ ちょっと‥‥\nおじさんに みせて おくれ！",
+        "chinese" : "请、请给我看看！",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House8.SootopolisCity_House8_Text_1900F7", "rs.script.SootopolisCity_House8.SootopolisCity_House8_Text_190431" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165945-919-16111364922300181703",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "おおきい ドジョッチ もってないの？\nそれは ざんねん‥‥",
+        "chinese" : "你没有大的泥泥鳅吗？\n真让人失望...",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House8.SootopolisCity_House8_Text_19065A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-165946-976-6054253943575613007",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "こんど おおきい ドジョッチ みせてね",
+        "chinese" : "如果你抓到一只大的泥泥鳅，\n请来给我看看！",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House8.SootopolisCity_House8_Text_19065A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-172629-011-16995190534134493909",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "こんど おおきい キノココ みせてね",
+        "chinese" : "如果你抓到一只大蘑蘑菇，\n请带来给我看看。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House8.SootopolisCity_House8_Text_190366" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-172639-013-6138471931635375338",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "おおきい キノココ もってないの？\nそれは ざんねん‥‥",
+        "chinese" : "你没有大的蘑蘑菇吗？\n那太可惜了...",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House8.SootopolisCity_House8_Text_190366" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-172647-145-10911289809237553350",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "うみに もぐったり\nかいだんを のぼったり おりたり‥‥",
+        "chinese" : "在海中潜水。\n在楼梯爬上爬下...",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity.SootopolisCity_Text_16972B" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-172649-940-15809146141958134272",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "このまちで くらして いると\nけっこう たくましく なるんだよね",
+        "chinese" : "如果你住在这个镇子，\n身体会变得健康的。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity.SootopolisCity_Text_16972B" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-172703-511-9090652790982268627",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "おくりびやま‥‥",
+        "chinese" : "送神山...",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House2.SootopolisCity_House2_Text_18FA66" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-172705-469-16919378836245087679",
+    "status" : "translated",
+    "translated" : 3,
+    "displayed" : 3,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ちょうじょうに ふたつのたまが\nおかれて いるのは ごぞんじ ですか‥‥？",
+        "chinese" : "在山顶上有两颗宝珠\n并排摆放着。你知道吗？",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.SootopolisCity_House2.SootopolisCity_House2_Text_18FA66" ]
+      } ]
+    }, {
+      "type" : "field_dialog_choice",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "はい",
+        "chinese" : "是",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_Yes" ]
+      }, {
+        "raw" : "いいえ",
+        "chinese" : "否",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_No" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-172738-262-71831257508770445",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "フレンドリィ ショップの となりの\nどうくつが とおれるように なっただろ！",
+        "chinese" : "那个在友好商店旁边的洞窟\n现在变成了通往另一边的隧道。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.VerdanturfTown.VerdanturfTown_Text_16CE30" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-172739-594-5532881569128291813",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "カナズミまで デボンの しんせいひんを\nかいに いきやすくなって うれしいよ！",
+        "chinese" : "太棒了--现在去卡那兹市\n购买得文的新产品容易多了。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.VerdanturfTown.VerdanturfTown_Text_16CE30" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-172743-215-16317319928451255812",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ぼくの ポケモン かわいさに\nすこし じしん でてきたからね",
+        "chinese" : "我对我的宝可梦的可爱度\n有些自信。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.VerdanturfTown.VerdanturfTown_Text_16CCD0" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-172744-546-17686527635042045979",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "コンテスト デビュー させたくて\nこの まちに きたんだ！",
+        "chinese" : "我想让它在华丽大赛出道，\n因此我才来到这里。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.VerdanturfTown.VerdanturfTown_Text_16CCD0" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-174347-290-6197388703632976018",
+    "status" : "translated",
+    "translated" : 3,
+    "displayed" : 3,
+    "regions" : [ {
+      "type" : "blender_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "もういちど きのみを まぜますか？",
+        "chinese" : "你想要再混合树果吗？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings2.gOtherText_BlendAnotherBerryPrompt" ]
+      } ]
+    }, {
+      "type" : "blender_choice",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "はい",
+        "chinese" : "是",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_Yes" ]
+      }, {
+        "raw" : "いいえ",
+        "chinese" : "否",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_No" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-174400-939-1358574886936675242",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "あたしの ポケモンへの きもち‥‥\nそれは まさに メロメロなのよ‥‥",
+        "chinese" : "啊，我对宝可梦的爱...\n它们在我心中激起的吸引力..",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.VerdanturfTown_ContestLobby.VerdanturfTown_ContestLobby_Text_177DEC" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-174402-859-4036760208665984311",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "あら へんなところ みられちゃった",
+        "chinese" : "哎呀！\n你不该看到我这样的！",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.VerdanturfTown_ContestLobby.VerdanturfTown_ContestLobby_Text_177DEC" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-174404-587-4040719759632023417",
+    "status" : "translated",
+    "translated" : 2,
+    "displayed" : 2,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "まあ いいわ",
+        "chinese" : "好吧，不管怎样。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.VerdanturfTown_ContestLobby.VerdanturfTown_ContestLobby_Text_177DEC" ]
+      }, {
+        "raw" : "あなた コンテストに でるのなら",
+        "chinese" : "如果你要参加华丽大赛，",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.VerdanturfTown_ContestLobby.VerdanturfTown_ContestLobby_Text_177DEC" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-174406-291-6071490598134306456",
+    "status" : "translated",
+    "translated" : 2,
+    "displayed" : 2,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "あなた コンテストに でるのなら",
+        "chinese" : "如果你要参加华丽大赛，",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.VerdanturfTown_ContestLobby.VerdanturfTown_ContestLobby_Text_177DEC" ]
+      }, {
+        "raw" : "この わざマシンは いかが？",
+        "chinese" : "那就试试这个招式吧。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.VerdanturfTown_ContestLobby.VerdanturfTown_ContestLobby_Text_177DEC" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-174408-092-407530099495038424",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "わざマシン45を てにいれた！",
+        "chinese" : "获得了招式学习器45。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.obtain_item.Text_ObtainedTheItem" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-174411-904-5376586607158084067",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ハルカは わざマシン45を\nわざマシンポケットに しまった！",
+        "chinese" : "小遥将招式学习器45\n放在了招式学习器口袋中。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.obtain_item.Text_PutItemInPocket" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-202719-517-943786063115234918",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "パパが すきそうな ばんぐみをやってる！\n‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥‥",
+        "chinese" : "爸爸也许会喜欢这档节目。\n... ... ... ... ... ...",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.event_scripts.UnknownString_81A0E68" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-202720-903-16537284843480633467",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "さきを いそがなきゃ！",
+        "chinese" : "该出发了！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.event_scripts.UnknownString_81A0E68" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-202728-235-13697540162262949442",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "こころの なかでは きっと\nハルカちゃんの こと",
+        "chinese" : "可能她不会说出口，\n但毕竟儿行千里母担忧啊，\n小遥。",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.script.LittlerootTown_MaysHouse_1F.LittlerootTown_BrendansHouse_1F_Text_1732B9" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-202757-313-1504861787992248688",
+    "status" : "partially_retained",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ポケモンも いるけど\n",
+        "chinese" : null,
+        "reason" : "original_dialogue_previous_tail",
+        "sourceQids" : [ "rs.script.LittlerootTown_MaysHouse_2F.LittlerootTown_BrendansHouse_2F_Text_1738F2" ]
+      }, {
+        "raw" : "かなり いい かんじだろ？",
+        "chinese" : "不过进展已经很不错了。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.LittlerootTown_MaysHouse_2F.LittlerootTown_BrendansHouse_2F_Text_1738F2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-202846-817-15091760445939768529",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "やせいの ジグザグマは たおれた！",
+        "chinese" : "野生的蛇纹熊\n倒下了！",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_AttackingFainted" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-202924-516-448556153713790599",
+    "status" : "translated",
+    "translated" : 3,
+    "displayed" : 3,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "つかまえた ジグザグマに\nニックネームを つけますか？",
+        "chinese" : "要给刚收服的蛇纹熊\n起个昵称吗？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_GiveNickname" ]
+      } ]
+    }, {
+      "type" : "battle_choice",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "はい",
+        "chinese" : "是",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_Yes" ]
+      }, {
+        "raw" : "いいえ",
+        "chinese" : "否",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_No" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-202927-185-10850704948377008979",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ジグザグマは マユミの パソコンに\nてんそうされた！",
+        "chinese" : "已将蛇纹熊\n传送至真由美的电脑里！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_SentToPC" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-202958-242-7694441995207820354",
+    "status" : "partially_retained",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ポケモンの あしあとの スケッチ\n",
+        "chinese" : null,
+        "reason" : "original_dialogue_previous_tail",
+        "sourceQids" : [ "rs.script.OldaleTown.OldaleTown_Text_16B12A" ]
+      }, {
+        "raw" : "よくみたら じぶんの あしあと だったよ‥‥",
+        "chinese" : "但结果发现那只是\n我自己的脚印而已...",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.OldaleTown.OldaleTown_Text_16B12A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-203030-763-4388842895583931008",
+    "status" : "translated",
+    "translated" : 7,
+    "displayed" : 7,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "まひなおし を\nいくつ おかいあげに なりますか？",
+        "chinese" : "解麻药吗？\n你想要多少个呢？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_HowManyYouWant" ]
+      } ]
+    }, {
+      "type" : "shop_list",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "モンスターボール 200円",
+        "chinese" : "精灵球",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.4" ]
+      }, {
+        "raw" : "キズぐすり 300円",
+        "chinese" : "伤药",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.13" ]
+      }, {
+        "raw" : "どくけし 100円",
+        "chinese" : "解毒药",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.14" ]
+      }, {
+        "raw" : "まひなおし 200円",
+        "chinese" : "解麻药",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.18" ]
+      }, {
+        "raw" : "ねむけざまし 250円",
+        "chinese" : "解眠药",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.17" ]
+      }, {
+        "raw" : "やめる",
+        "chinese" : "取消",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_CancelNoTerminator" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-203034-052-3147780542857744794",
+    "status" : "translated",
+    "translated" : 9,
+    "displayed" : 9,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "まひなおしを 1コで\n200円 おかいあげですか？",
+        "chinese" : "是1个解麻药吗？\n一共是$200。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_ThatWillBe" ]
+      } ]
+    }, {
+      "type" : "shop_list",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "モンスターボール 200円",
+        "chinese" : "精灵球",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.4" ]
+      }, {
+        "raw" : "キズぐすり 300円",
+        "chinese" : "伤药",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.13" ]
+      }, {
+        "raw" : "どくけし 100円",
+        "chinese" : "解毒药",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.14" ]
+      }, {
+        "raw" : "まひなおし 200円",
+        "chinese" : "解麻药",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.18" ]
+      }, {
+        "raw" : "ねむけざまし 250円",
+        "chinese" : "解眠药",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.17" ]
+      }, {
+        "raw" : "やめる",
+        "chinese" : "取消",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_CancelNoTerminator" ]
+      } ]
+    }, {
+      "type" : "shop_choice",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "はい",
+        "chinese" : "是",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_Yes" ]
+      }, {
+        "raw" : "いいえ",
+        "chinese" : "否",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_No" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-203112-181-3736379033528809104",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "カイオーガは\nなみのりを つかった！",
+        "chinese" : "盖欧卡使出了冲浪！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.surf.gText_PlayerUsedSurf" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-203140-169-8568226038119638598",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "タマゴを かえそうと おもって\nすなぶろに いれて あたためていたが",
+        "chinese" : "我本来想把它埋在\n温泉旁的热沙子里来孵化。但这样\n好像还不够...",
+        "reason" : "reviewed_original_dialogue_early_span",
+        "sourceQids" : [ "rs.script.LavaridgeTown.LavaridgeTown_Text_16C174" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-203143-448-3775821329915672278",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "すなぶろに いれて あたためていたが\nそれだけ じゃあ だめらしいの‥‥",
+        "chinese" : null,
+        "reason" : "original_dialogue_scroll_context_required",
+        "sourceQids" : [ "rs.script.LavaridgeTown.LavaridgeTown_Text_16C174" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-203157-903-16591842338939149060",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ポケモンと いっしょに あるいていると\nなんだか ポケモンが なついてくれるような",
+        "chinese" : null,
+        "reason" : "original_dialogue_scroll_context_required",
+        "sourceQids" : [ "rs.script.LavaridgeTown_PokemonCenter_1F.LavaridgeTown_PokemonCenter_1F_Text_176E92" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-203200-701-16752162449486941229",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "なんだか ポケモンが なついてくれるような\nそんな きが するのよね",
+        "chinese" : null,
+        "reason" : "original_dialogue_scroll_context_required",
+        "sourceQids" : [ "rs.script.LavaridgeTown_PokemonCenter_1F.LavaridgeTown_PokemonCenter_1F_Text_176E92" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-205858-125-3284478964899153892",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "boot_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "でんちぎれの ために\nとけいが うごかなくなりました",
+        "chinese" : "RTC电池电量已耗尽。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gBatteryDryMessage" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-205934-459-5226156681591914720",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "intro_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "いやー おまたせ おまたせ！",
+        "chinese" : "你好！让你久等了！",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_Welcome" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-205936-343-11568799996905539687",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "intro_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ポケットモンスターの せかいへ\nようこそ！",
+        "chinese" : "欢迎来到精灵宝可梦的世界！",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_Welcome" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-205937-653-10735430994711486674",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "intro_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "わたしの なまえは オダマキ！",
+        "chinese" : "我的名字是小田卷。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_Welcome" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210138-212-2046852664542714342",
+    "status" : "translated",
+    "translated" : 4,
+    "displayed" : 4,
+    "regions" : [ {
+      "type" : "bag_category",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "どうぐ",
+        "chinese" : "道具",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.easy_chat_group_lifestyle.gEasyChatGroupWords_Lifestyle.29" ]
+      } ]
+    }, {
+      "type" : "bag_list",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "キズぐすり × 1",
+        "chinese" : "伤药",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.13" ]
+      }, {
+        "raw" : "バッグをとじる",
+        "chinese" : "合上包包",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_CloseBag" ]
+      } ]
+    }, {
+      "type" : "bag_description",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "キズぐすり を\n1コ あずけました",
+        "chinese" : "存放了1个\n伤药。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_DepositedItems" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210141-909-4736704031719577547",
+    "status" : "translated",
+    "translated" : 3,
+    "displayed" : 3,
+    "regions" : [ {
+      "type" : "bag_category",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "どうぐ",
+        "chinese" : "道具",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.easy_chat_group_lifestyle.gEasyChatGroupWords_Lifestyle.29" ]
+      } ]
+    }, {
+      "type" : "bag_list",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "バッグをとじる",
+        "chinese" : "合上包包",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.gOtherText_CloseBag" ]
+      } ]
+    }, {
+      "type" : "bag_description",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "パソコンへ\nもどります",
+        "chinese" : "回到\n电脑中。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_ReturnTo", "rs.common.strings.OtherText_ThePC" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210146-899-307691601828481543",
+    "status" : "translated",
+    "translated" : 4,
+    "displayed" : 4,
+    "regions" : [ {
+      "type" : "pc_item_heading",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "どうぐを ひきだす",
+        "chinese" : "取走道具",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.PCText_WithdrawItem" ]
+      } ]
+    }, {
+      "type" : "pc_item_list",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "キズぐすり × 1",
+        "chinese" : "伤药",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.items.gItems.13" ]
+      }, {
+        "raw" : "やめる",
+        "chinese" : "取消",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gPCText_Cancel" ]
+      } ]
+    }, {
+      "type" : "pc_item_description",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "キズぐすり を\n1コ ひきだしました",
+        "chinese" : "取走了1个\n伤药。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_WithdrewThing" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210233-782-11495778955460129136",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "え？ オダマキはかせ？",
+        "chinese" : "嗯？小田卷博士？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173B29" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210235-830-9840768704274484756",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "はかせ なら フィールドワークに\nでかけていて いませんよ",
+        "chinese" : "博士外出做户外研究了。\n所以他不在这里。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173B29" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210239-551-1922090365372086245",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "‥‥あ フィールドワークって いうのは",
+        "chinese" : "哦，我解释一下户外研究。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173B29" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210241-627-3031736239359913260",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "じっさいに のやまへ でかけていって\nけんきゅうを すること ですね！",
+        "chinese" : "就是在自然环境中研究事物，\n比如田野和山脉，\n而不是在实验室里。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173B29" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210243-055-13090788600850324053",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "はかせは つくえのうえで けんきゅうを\nするよりも じっさいに そとへ とびだして",
+        "chinese" : "博士不是喜欢做案头工作的人。\n他是那种宁愿在外身体力行，\n也不愿在这里阅读的人。",
+        "reason" : "reviewed_original_dialogue_early_span",
+        "sourceQids" : [ "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173B29", "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173C88" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210330-971-5898844368727612641",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "えーと どなた かしら？",
+        "chinese" : "你好。你是哪位？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_MaysHouse_1F.LittlerootTown_MaysHouse_1F_Text_1730C2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210334-041-5702286192564532991",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "そうか あなたが おとなりに\nひっこしてきた Xvくん ね！",
+        "chinese" : "啊，是Xv吧，\n刚刚搬来的邻居！你好！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_MaysHouse_1F.LittlerootTown_MaysHouse_1F_Text_1730C2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210336-496-1326538610704379144",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "うちにも あなたと おなじ としごろの\nむすめが いるのよ！",
+        "chinese" : "我家的女儿\n也和你差不多大。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_MaysHouse_1F.LittlerootTown_MaysHouse_1F_Text_1730C2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210338-464-10458862393751373525",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "「あたらしい おともだちが できる！」\nなんて とても たのしみに してたのよ",
+        "chinese" : "特别喜欢交朋友。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_MaysHouse_1F.LittlerootTown_MaysHouse_1F_Text_1730C2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210339-882-7656417820962040410",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "2かいの へやに いると おもうわ！",
+        "chinese" : "这会儿\n应该在楼上吧。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_MaysHouse_1F.LittlerootTown_MaysHouse_1F_Text_1730C2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210411-159-12106770080012488927",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "で でね\nおとうさん‥‥ オダマキはかせ から",
+        "chinese" : "我...\n我从爸爸小田卷博士那里\n听说过你，Xv。",
+        "reason" : "reviewed_original_dialogue_early_span",
+        "sourceQids" : [ "rs.script.LittlerootTown_MaysHouse_2F.LittlerootTown_BrendansHouse_2F_Text_1733AF" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210551-498-273954651946101581",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "きみのことは おとうさん から\nいつも きかされていたよ！",
+        "chinese" : "我从你父亲那里听说了\n很多关于你的事。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173D94" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210554-088-16512264362920757149",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "それにしては さっきの たたかいぶり\nなかなか みごと だったよ！",
+        "chinese" : "但你刚才的战斗表现，\n真是沉着冷静、游刃有余！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173D94" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210555-493-2823513862701455990",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "やっぱり きみには おとうさんの\nちが ながれて いるんだな！",
+        "chinese" : "毕竟你身上流淌着\n你父亲的血脉啊！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173D94" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210556-860-7394576293336575650",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "そうそう！ たすけてくれた おれいに\nさっきの ポケモンは わたしから",
+        "chinese" : "对了。为了感谢你救了我，\n刚才用的那只宝可梦就送你吧。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173D94" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210557-871-10312214146629067271",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "さっきの ポケモンは わたしから\nきみへの プレゼントに しよう！",
+        "chinese" : "对了。为了感谢你救了我，\n刚才用的那只宝可梦就送你吧。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173D94" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210558-964-5886300015800115947",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "Xvは\nキモリを もらった！",
+        "chinese" : "Xv获得了木守宫！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173D94" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210603-027-8068873490601357962",
+    "status" : "translated",
+    "translated" : 3,
+    "displayed" : 3,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "オダマキ『せっかく だから キモリに\nニックネームを つけてみては どうだい？",
+        "chinese" : "小田卷博士：既然你拿到了它，\n为何不给木守宫取个昵称呢？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown_ProfessorBirchsLab.LittlerootTown_ProfessorBirchsLab_Text_173EF8" ]
+      } ]
+    }, {
+      "type" : "field_dialog_choice",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "はい",
+        "chinese" : "是",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_Yes" ]
+      }, {
+        "raw" : "いいえ",
+        "chinese" : "否",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_No" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-210956-278-16202285241063152128",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ここは 103ばん どうろ\n↓ コトキタウン",
+        "chinese" : "103号道路\n↓古玫镇",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.Route103.Route103_Text_16D9FB" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-211114-628-172835168014640939",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "キモリは\nレベル7 に あがった！",
+        "chinese" : "木守宫\n上升到了等级7！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_GrewLevel" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-211121-511-17079676438322160488",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "うわっ！ すごい すごい！\nXvくん つよい じゃない！",
+        "chinese" : "哇！太棒了！\nXv，你相当厉害呢！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.Route103.Route103_Text_16D65B" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-211315-469-13476192627717300087",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ママ『Xv！ Xv！\nオダマキはかせに あいさつ した？",
+        "chinese" : "妈妈：Xv！Xv！\n你跟小田卷博士打过招呼了吗？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown.LittlerootTown_Text_16A8FD" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-211339-118-3262096920174436409",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "あなたが じぶんの ポケモンを\nもつように なった だなんて‥‥",
+        "chinese" : "真没想到，你现在也有了\n属于自己的宝可梦...",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown.LittlerootTown_Text_16AB10" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-211341-265-3153830704184791195",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "もつように なった だなんて‥‥\nパパが しったら おおよろこび するわよ！",
+        "chinese" : "你爸爸一定会非常高兴的。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown.LittlerootTown_Text_16AB10" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-211342-920-16573474876552004284",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "‥‥ でも むりは しないでね\nなにか あれば かえって くればいいから",
+        "chinese" : "...不过，出门千万要小心。\n要是遇到了困难，随时都能回家。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.LittlerootTown.LittlerootTown_Text_16AB10" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-211521-183-7645174029449155609",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ここは 102ばん どうろ\n→ コトキタウン",
+        "chinese" : "102号道路\n→古玫镇",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.Route102.Route102_Text_16D547" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-214748-852-6046091852823233738",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ゆけっ！ キモリ！",
+        "chinese" : "上吧！木守宫！",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_SentOutSingle6" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-214831-824-3729470758831919628",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "たんぱんこぞうの カズキ\nとの しょうぶに かった！",
+        "chinese" : "战胜了\n短裤小子 和树！",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_PlayerDefeatedTrainer2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-214834-695-2932695826819869889",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ああ まけた‥‥\nもっと そだてておけば よかったよ",
+        "chinese" : "啊啊，我输了...\n我还要再多练练啊...",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.trainers.Route102_Text_1B7A2C" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-214853-292-12381245584627618888",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "むしとりしょうねんの シンイチは\nケムッソを くりだした！",
+        "chinese" : "捕虫少年 真一派出了\n刺尾虫！",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_SentOutSingle1" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-214946-339-8297058593368852792",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "むしとりしょうねんの シンイチ\nとの しょうぶに かった！",
+        "chinese" : "战胜了\n捕虫少年 真一！",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_PlayerDefeatedTrainer2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215039-455-8349254686211127992",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "たんぱんこぞうの イサムが\nしょうぶを しかけてきた！",
+        "chinese" : "短裤小子 勇\n前来挑战了！",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_SingleWantToBattle1" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215041-207-14263690762505511145",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "たんぱんこぞうの イサムは\nポチエナを くりだした！",
+        "chinese" : "短裤小子 勇派出了\n土狼犬！",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_SentOutSingle1" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215131-475-12181466277459983719",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "かてると おもったから\nこえを かけたのに！",
+        "chinese" : "我刚才主动叫住你，\n是因为我觉得自己能赢...",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.trainers.Route102_Text_1B7B9D" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215139-064-15766259698308473734",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "オレンのみが 2こ できてる！",
+        "chinese" : "是2颗橙橙果！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.berry_tree.Route102_Text_1A17C0" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215141-260-13665356375632124760",
+    "status" : "translated",
+    "translated" : 3,
+    "displayed" : 3,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "オレンのみを とりますか？",
+        "chinese" : "你想要摘下橙橙果吗？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.berry_tree.Route102_Text_1A17C0" ]
+      } ]
+    }, {
+      "type" : "field_dialog_choice",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "はい",
+        "chinese" : "是",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_Yes" ]
+      }, {
+        "raw" : "いいえ",
+        "chinese" : "否",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_No" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215143-683-2397407825583578549",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "Xvは オレンのみを 2こ とった！",
+        "chinese" : "Xv摘下了2颗橙橙果。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.berry_tree.Route102_Text_1A17FD" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215150-997-893997718318481204",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "つちは もとの ふかふかに もどった！",
+        "chinese" : "土壤回到了松松软软的状态。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.berry_tree.Route102_Text_1A181A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215154-387-6359539915503901536",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "モモンのみが 2こ できてる！",
+        "chinese" : "是2颗桃桃果！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.berry_tree.Route102_Text_1A17C0" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215155-696-8624404262806484467",
+    "status" : "translated",
+    "translated" : 3,
+    "displayed" : 3,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "モモンのみを とりますか？",
+        "chinese" : "你想要摘下桃桃果吗？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.berry_tree.Route102_Text_1A17C0" ]
+      } ]
+    }, {
+      "type" : "field_dialog_choice",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "はい",
+        "chinese" : "是",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_Yes" ]
+      }, {
+        "raw" : "いいえ",
+        "chinese" : "否",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_No" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215157-772-9220748567623846006",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "Xvは モモンのみを 2こ とった！",
+        "chinese" : "Xv摘下了2颗桃桃果。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.berry_tree.Route102_Text_1A17FD" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215201-915-4754497350868392306",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "つちは もとの ふかふかに もどった！",
+        "chinese" : "土壤回到了松松软软的状态。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.berry_tree.Route102_Text_1A181A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215209-406-1032116790632532497",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "Xvは ふかふかの つちに\nモモンのみを うめた！",
+        "chinese" : "Xv在松松软软的土壤里\n种下了一颗桃桃果。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.berry_tree.Route102_Text_1A16FB" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215337-407-18408184235988339366",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "わたしが あなたに\nきょうりょく しちゃった みたいね‥‥",
+        "chinese" : "我反而做了你\n训练家生涯的垫脚石...",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.trainers.Route102_Text_1B7CEC" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215407-981-14445053771548175235",
+    "status" : "partially_retained",
+    "translated" : 7,
+    "displayed" : 7,
+    "regions" : [ {
+      "type" : "party_recovery",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "4つの ことばを くみあわせて\nプロフィールを つくろう！",
+        "chinese" : "通过组合四条短语\n来创建个人资料。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_MakeProfilePage1", "rs.common.strings.OtherText_MakeProfilePage2" ]
+      } ]
+    }, {
+      "type" : "profile_editor",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "プロフィール",
+        "chinese" : "个人资料",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_Profile" ]
+      }, {
+        "raw" : "ポケモン",
+        "chinese" : "宝可梦",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_Poke" ]
+      }, {
+        "raw" : "だいすき",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      }, {
+        "raw" : "トレーナー",
+        "chinese" : "训练家",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.easy_chat_group_name_strings.gEasyChatGroupName_Trainer", "rs.common.easy_chat_group_trainer.gEasyChatGroupWords_Trainer.11" ]
+      }, {
+        "raw" : "でーす！",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      }, {
+        "raw" : "ぜんぶけす",
+        "chinese" : "删除全部文本",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_TextNoDelete" ]
+      }, {
+        "raw" : "やめる",
+        "chinese" : "取消",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_CancelNoTerminator" ]
+      }, {
+        "raw" : "けってい",
+        "chinese" : "确认",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_Confirm" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-215520-533-10875960410756791601",
+    "status" : "translated",
+    "translated" : 2,
+    "displayed" : 2,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "で タイプには あいしょうが あるから",
+        "chinese" : "所有属性在面对其他属性时都有\n效果绝佳或效果不好的情况。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.PetalburgCity_PokemonCenter_1F.PetalburgCity_PokemonCenter_1F_Text_17BDC5" ]
+      }, {
+        "raw" : "ポケモンしょうぶの とき",
+        "chinese" : "宝可梦的属性相克关系，\n可能会左右对战的难易度。",
+        "reason" : "reviewed_original_dialogue_early_span",
+        "sourceQids" : [ "rs.script.PetalburgCity_PokemonCenter_1F.PetalburgCity_PokemonCenter_1F_Text_17BDC5" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-220202-954-303128315640178053",
+    "status" : "translated",
+    "translated" : 2,
+    "displayed" : 2,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "で タイプには あいしょうが あるから",
+        "chinese" : "所有属性在面对其他属性时都有\n效果绝佳或效果不好的情况。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.PetalburgCity_PokemonCenter_1F.PetalburgCity_PokemonCenter_1F_Text_17BDC5" ]
+      }, {
+        "raw" : "ポケモンしょうぶの とき",
+        "chinese" : "宝可梦的属性相克关系，\n可能会左右对战的难易度。",
+        "reason" : "reviewed_original_dialogue_early_span",
+        "sourceQids" : [ "rs.script.PetalburgCity_PokemonCenter_1F.PetalburgCity_PokemonCenter_1F_Text_17BDC5" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-222157-456-16021581952246517341",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "みずタイプや じめんタイプに つよくて\nほのおタイプが にがて なのよね！",
+        "chinese" : "它对水和地面属性优势显著。\n\n但是，它对火属性的\n宝可梦居于劣势。",
+        "reason" : "reviewed_original_dialogue_span",
+        "sourceQids" : [ "rs.script.PetalburgCity_PokemonCenter_1F.PetalburgCity_PokemonCenter_1F_Text_17BE6C" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-222702-313-6173402973855744309",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "えらべる ことばは\nすごく たくさん あるから",
+        "chinese" : "有很多文本片段可供你使用。",
+        "reason" : "reviewed_original_visible_dialogue_fragment",
+        "sourceQids" : [ "rs.script.mystery_event_club.PetalburgCity_PokemonCenter_1F_Text_1B1D3A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-222718-048-14017500813068269563",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "グループを えらんで‥‥\nそのあとに えらんだ グループの",
+        "chinese" : "首先选择\n要显示的文本片段组，",
+        "reason" : "reviewed_original_visible_dialogue_fragment",
+        "sourceQids" : [ "rs.script.mystery_event_club.PetalburgCity_PokemonCenter_1F_Text_1B1D3A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-222720-372-3554677583045967503",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "そのあとに えらんだ グループの\nことばが いくつも でてくるから",
+        "chinese" : "来查看选择的列表。",
+        "reason" : "reviewed_original_visible_dialogue_fragment",
+        "sourceQids" : [ "rs.script.mystery_event_club.PetalburgCity_PokemonCenter_1F_Text_1B1D3A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-222721-801-9605874164804132190",
+    "status" : "translated",
+    "translated" : 2,
+    "displayed" : 2,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ことばが いくつも でてくるから",
+        "chinese" : "来查看选择的列表。",
+        "reason" : "reviewed_original_visible_dialogue_fragment",
+        "sourceQids" : [ "rs.script.mystery_event_club.PetalburgCity_PokemonCenter_1F_Text_1B1D3A" ]
+      }, {
+        "raw" : "そこから すきな ことばを",
+        "chinese" : "然后，挑选你想要的选项。",
+        "reason" : "reviewed_original_visible_dialogue_fragment",
+        "sourceQids" : [ "rs.script.mystery_event_club.PetalburgCity_PokemonCenter_1F_Text_1B1D3A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-222759-399-559262466118231666",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ほら ここが トウカシティの ジムさ！",
+        "chinese" : "看到了吗？\n这就是橙华市的道馆。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.PetalburgCity.PetalburgCity_Text_164426" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-222828-852-12410985805266373254",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "あぁ‥‥",
+        "chinese" : "唉...",
+        "reason" : "reviewed_original_dialogue_scene",
+        "sourceQids" : [ "rs.script.PetalburgCity_House1.PetalburgCity_House1_Text_17BB4A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-222913-037-2046003094381869637",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "パパ『うむ‥‥\nモンスターボールは あげるから",
+        "chinese" : "爸爸：嗯。我再给你\n一个精灵球。",
+        "reason" : "reviewed_original_visible_dialogue_fragment",
+        "sourceQids" : [ "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A0EB" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-222917-057-782233829015600036",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ミツルは\nモンスターボールを もらった！",
+        "chinese" : "满充获得了精灵球！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A0EB" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-223113-203-4670171279334588661",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "そうだな ジムバッジを\n4つ あつめられたら そのときは",
+        "chinese" : "等你拿到四枚\n道馆徽章，",
+        "reason" : "reviewed_original_visible_dialogue_fragment",
+        "sourceQids" : [ "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A41E" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-223252-954-7674198752582461978",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "Xvは キズぐすりを\nみつけた！",
+        "chinese" : "Xv发现了伤药！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.obtain_item.Text_FoundOneItem" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-223406-381-15163184871219666069",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "おぼっちゃまの ミツグが\nしょうぶを しかけてきた！",
+        "chinese" : "富家少爷 小贡\n前来挑战了！",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_SingleWantToBattle1" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-223459-768-13103350612114248380",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "あいての ジグザグマは かいふくのくすりで\nたいりょくを かいふくした！",
+        "chinese" : "对手蛇纹熊使用全复药\n恢复了健康！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_RestoredHealth" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-223536-289-2064101115301470812",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "キモリは\nでんこうせっかを おぼえた！",
+        "chinese" : "木守宫学会了\n电光一闪！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_LearnedMove", "rs.common.battle_strings.BattleText_LearnedMove2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261118-223541-724-11411754543676762263",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "どうして かてないんだ‥‥！？",
+        "chinese" : "为什么我赢不了？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.trainers.Route104_Text_1B8911" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-004918-461-3088700425882519154",
+    "status" : "translated",
+    "translated" : 8,
+    "displayed" : 8,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "なかには かいりきが\nきろくされていた！",
+        "chinese" : "里面包含了\n怪力。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_ContainsMove" ]
+      } ]
+    }, {
+      "type" : "bag_category",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "わざマシン",
+        "chinese" : "招式学习器",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.OtherText_TMsHMs" ]
+      } ]
+    }, {
+      "type" : "bag_list",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "No46どろぼう × 1",
+        "chinese" : "小偷",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.168" ]
+      }, {
+        "raw" : "No47はがねのつばさ × 1",
+        "chinese" : "钢翼",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.211" ]
+      }, {
+        "raw" : "No48スキルスワップ × 1",
+        "chinese" : "特性互换",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.285" ]
+      }, {
+        "raw" : "No50オーバーヒート × 1",
+        "chinese" : "过热",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.315" ]
+      }, {
+        "raw" : "ひでん1いあいぎり",
+        "chinese" : "居合劈",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.15" ]
+      }, {
+        "raw" : "ひでん2そらをとぶ",
+        "chinese" : "飞翔",
+        "reason" : "unique_original_rsc_source",
+        "sourceQids" : [ "rs.common.move_names.gMoveNames.19" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-004922-150-14536003457746636821",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "かいりきを\nポケモンに おぼえさせますか？",
+        "chinese" : "要将怪力教授给\n宝可梦吗？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_ContainsMove" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-004927-995-4925284290482866221",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "party_recovery",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ラグラージは あたらしく\nかいりきを おぼえたい‥‥！",
+        "chinese" : "巨沼怪想要学习\n怪力。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_WantsToLearn" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-004930-731-9559689075784849733",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "party_recovery",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "しかし ラグラージは わざを 4つ\nおぼえるので せいいっぱいだ！",
+        "chinese" : "但是，巨沼怪最多只能\n学习四个招式。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_WantsToLearn" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-004932-376-18387251182737282362",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "party_recovery",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "かいりきの かわりに\nほかの わざを わすれさせますか？",
+        "chinese" : "为了学习怪力，\n要忘记其他的招式吗？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_WantsToLearn" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-004934-740-13714488814904478733",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "party_recovery",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "どの わざを\nわすれさせたい？",
+        "chinese" : "要忘记哪个招式呢？",
+        "reason" : "original_source_print_padding",
+        "sourceQids" : [ "rs.common.strings.gOtherText_WhichMoveToForget2", "rs.common.strings2.gOtherText_WhichMoveToForget" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-004947-066-4868153235537994972",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "party_recovery",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "1 2の ‥‥‥ ポカン！",
+        "chinese" : "1，2，... ... ... 砰！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_ForgetMove123_2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-004948-915-12160876094432049620",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "party_recovery",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ラグラージは マッドショットの\nつかいかたを きれいに わすれた！",
+        "chinese" : "巨沼怪忘记了泥巴射击。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_ForgetMove123_2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-004950-319-2975347277337480645",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "party_recovery",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "そして‥‥！",
+        "chinese" : "然后...",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_ForgetMove123_2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-004951-916-15576377724167720936",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "party_recovery",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ラグラージは あたらしく\nかいりきを おぼえた！",
+        "chinese" : "巨沼怪学会了\n怪力！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gOtherText_LearnedMove" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005001-305-13571898319567391454",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "party_short_prompt",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ラグラージを どうする？",
+        "chinese" : "要对巨沼怪做什么呢？",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.common.strings.OtherText_DoWhat" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005140-225-11231811396801338334",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "タマゴを かえそうと おもって\nすなぶろに いれて あたためていたが",
+        "chinese" : "我本来想把它埋在\n温泉旁的热沙子里来孵化。但这样\n好像还不够...",
+        "reason" : "reviewed_original_dialogue_early_span",
+        "sourceQids" : [ "rs.script.LavaridgeTown.LavaridgeTown_Text_16C174" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005140-380-3060674138258309010",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "タマゴを かえそうと おもって\nすなぶろに いれて あたためていたが",
+        "chinese" : "我本来想把它埋在\n温泉旁的热沙子里来孵化。但这样\n好像还不够...",
+        "reason" : "reviewed_original_dialogue_early_span",
+        "sourceQids" : [ "rs.script.LavaridgeTown.LavaridgeTown_Text_16C174" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005149-405-10931680276549876792",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "そうかね‥‥",
+        "chinese" : null,
+        "reason" : "original_dialogue_start_context_required",
+        "sourceQids" : [ "rs.script.LavaridgeTown.LavaridgeTown_Text_16C33C", "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A653" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005340-332-6047964440501290992",
+    "status" : "translated",
+    "translated" : 3,
+    "displayed" : 3,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "もらった ダンバルに\nニックネームを つけますか？",
+        "chinese" : "想要为你得到的铁哑铃\n取个昵称吗？",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.script.event_scripts.RustboroCity_DevonCorp_2F_Text_1A1102" ]
+      } ]
+    }, {
+      "type" : "field_dialog_choice",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "はい",
+        "chinese" : "是",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_Yes" ]
+      }, {
+        "raw" : "いいえ",
+        "chinese" : "否",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.OtherText_No" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005513-049-646242635655434078",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "intro_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ポケットモンスター\n‥‥すなわち ポケモン",
+        "chinese" : "“精灵宝可梦”...\n也就是宝可梦。",
+        "reason" : "complete_original_dialogue_record",
+        "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_ThisIsPokemon" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005520-981-11498952292298510406",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "intro_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "いっしょに くらして いるんだ！",
+        "chinese" : "人类与宝可梦共同生活",
+        "reason" : "reviewed_original_reordered_dialogue_fragment",
+        "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_WorldInhabitedByPokemon" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005528-107-13603754697411549301",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "intro_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ところで きみは‥‥？",
+        "chinese" : "那么，请问你是？",
+        "reason" : "complete_original_dialogue_record",
+        "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_AndYouAre" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005531-109-7495715069706102603",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "intro_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "おとこのこ？\nそれとも おんなのこ？",
+        "chinese" : "你是男孩子？\n还是女孩子呢？",
+        "reason" : "complete_original_dialogue_record",
+        "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_AreYouBoyOrGirl" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005533-555-4010806831131178033",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "intro_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "なまえも おしえて くれるかい！",
+        "chinese" : "好的。\n你叫什么名字？",
+        "reason" : "complete_original_dialogue_record",
+        "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_WhatsYourName" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005550-071-17755153198181033387",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "intro_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "Xvくん だね？",
+        "chinese" : "原来是Xv啊？",
+        "reason" : "original_intro_name_confirmation",
+        "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_SoItsPlayer" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005553-686-630752260936046670",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "intro_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "‥‥そうか！",
+        "chinese" : null,
+        "reason" : "original_dialogue_start_context_required",
+        "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_AhOkayYouArePlayer" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005555-247-7836905222989179024",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "intro_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "きみが こんど わたしの すむ まち\nミシロタウンに ひっこして くる",
+        "chinese" : null,
+        "reason" : "original_dialogue_player_required",
+        "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_AhOkayYouArePlayer" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005713-624-11630144864590177082",
+    "status" : "translated",
+    "translated" : 3,
+    "displayed" : 3,
+    "regions" : [ {
+      "type" : "pc_item_heading",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "どうぐを ひきだす",
+        "chinese" : "取走道具",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.strings.PCText_WithdrawItem" ]
+      } ]
+    }, {
+      "type" : "pc_item_list",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "やめる",
+        "chinese" : "取消",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gPCText_Cancel" ]
+      } ]
+    }, {
+      "type" : "pc_item_description",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "まえに もどります！",
+        "chinese" : "返回至上一级\n菜单。",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.strings.gMenuText_GoBackToPrev" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-005833-255-7452658226357405021",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "で でね\nおとうさん‥‥ オダマキはかせ から",
+        "chinese" : "我...\n我从爸爸小田卷博士那里\n听说过你",
+        "reason" : "reviewed_original_dialogue_early_without_name",
+        "sourceQids" : [ "rs.script.LittlerootTown_MaysHouse_2F.LittlerootTown_BrendansHouse_2F_Text_1733AF" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-010543-575-10779734695762735453",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "あら Xvくん！",
+        "chinese" : null,
+        "reason" : "original_dialogue_start_context_required",
+        "sourceQids" : [ "rs.script.Route103.Route103_Text_16D5B6" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-011936-290-9047063570602263164",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "そんなあ‥‥",
+        "chinese" : null,
+        "reason" : "original_dialogue_start_context_required",
+        "sourceQids" : [ "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A653", "rs.script.mystery_event_club.PetalburgCity_PokemonCenter_1F_Text_1B1FA3" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-012016-864-7857455843259868808",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "それでは また おこしください",
+        "chinese" : null,
+        "reason" : "original_source_record_conflict",
+        "sourceQids" : [ "rs.script.cable_club.OldaleTown_PokemonCenter_2F_Text_1A4B59", "rs.script.lottery_corner.LilycoveCity_DepartmentStore_1F_Text_1C4C85", "rs.script.lottery_corner.LilycoveCity_DepartmentStore_1F_Text_1C501C" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-012026-303-5851493439468616627",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "それでは また おこしください",
+        "chinese" : null,
+        "reason" : "original_source_record_conflict",
+        "sourceQids" : [ "rs.script.cable_club.OldaleTown_PokemonCenter_2F_Text_1A4B59", "rs.script.lottery_corner.LilycoveCity_DepartmentStore_1F_Text_1C4C85", "rs.script.lottery_corner.LilycoveCity_DepartmentStore_1F_Text_1C501C" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-012119-970-9236918147198398011",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "あぁ‥‥",
+        "chinese" : "唉...",
+        "reason" : "reviewed_original_dialogue_scene",
+        "sourceQids" : [ "rs.script.PetalburgCity_House1.PetalburgCity_House1_Text_17BB4A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-012211-044-1845600125550067629",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ポケモン どくを くらったまま\nあるいていると たいりょく なくなって",
+        "chinese" : "如果你带着中毒的宝可梦走动，\n它会因中毒流失体力直到倒下。\n带上一些解毒药吧。",
+        "reason" : "reviewed_original_dialogue_early_span",
+        "sourceQids" : [ "rs.script.PetalburgCity_Mart.PetalburgCity_Mart_Text_17C0BC" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-012408-129-16195298700582204952",
+    "status" : "translated",
+    "translated" : 1,
+    "displayed" : 1,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ジグザグマ\nもどれ！",
+        "chinese" : "蛇纹熊，回来吧！",
+        "reason" : "complete_original_source_record",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_ComeBackSingle2" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-012453-130-8305811293428510711",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "パパ『さて‥‥",
+        "chinese" : null,
+        "reason" : "original_dialogue_start_context_required",
+        "sourceQids" : [ "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A2A4", "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A653" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-092022-815-1046128911975845779",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "intro_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "‥‥そうか！",
+        "chinese" : null,
+        "reason" : "original_dialogue_start_context_required",
+        "sourceQids" : [ "rs.script.birch_speech.gBirchSpeech_AhOkayYouArePlayer" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-093009-916-708788789806213995",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ママ『Xv",
+        "chinese" : null,
+        "reason" : "original_dialogue_start_context_required",
+        "sourceQids" : [ "rs.script.LittlerootTown_BrendansHouse_1F.LittlerootTown_BrendansHouse_1F_Text_172531", "rs.script.LittlerootTown_BrendansHouse_1F.LittlerootTown_MaysHouse_1F_Text_172574" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-094658-957-9791168147045576318",
+    "status" : "partially_retained",
+    "translated" : 4,
+    "displayed" : 4,
+    "regions" : [ {
+      "type" : "battle_prompt",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "ミズゴロウは どうする？",
+        "chinese" : "水跃鱼要做\n什么呢？",
+        "reason" : "reviewed_original_template_binding",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_OtherMenu" ]
+      } ]
+    }, {
+      "type" : "battle_action",
+      "status" : "unknown_glyph",
+      "units" : [ {
+        "raw" : "たたかう",
+        "chinese" : "战斗",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_MenuOptions" ]
+      }, {
+        "raw" : "�バッグ",
+        "chinese" : null,
+        "reason" : "invalid_or_unknown_input",
+        "sourceQids" : [ ]
+      }, {
+        "raw" : "ポケモン",
+        "chinese" : "宝可梦",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_MenuOptions" ]
+      }, {
+        "raw" : "にげる",
+        "chinese" : "逃走",
+        "reason" : "reviewed_original_visible_span",
+        "sourceQids" : [ "rs.common.battle_strings.BattleText_MenuOptions" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-100036-344-12323659162708467442",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "あぁ‥‥",
+        "chinese" : null,
+        "reason" : "original_dialogue_start_context_required",
+        "sourceQids" : [ "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A653", "rs.script.PetalburgCity_House1.PetalburgCity_House1_Text_17BB4A" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-100122-968-6294516453525914961",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "パパ『ん？",
+        "chinese" : null,
+        "reason" : "original_dialogue_start_context_required",
+        "sourceQids" : [ "rs.script.LittlerootTown_BrendansHouse_1F.LittlerootTown_BrendansHouse_1F_Text_17298B", "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_179DF6" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-100345-111-12571400576788477786",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "パパ『さて‥‥",
+        "chinese" : null,
+        "reason" : "original_dialogue_start_context_required",
+        "sourceQids" : [ "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A2A4", "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A653" ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-100927-041-15668749576560067127",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "こんなに ポケモン いるのに\nかてなかったのか‥‥",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-101024-186-11091695358915553954",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "やせいの キノココの ほうしで\nミズゴロウは ねむってしまった！",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-101123-372-8425610421766866316",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "‥‥ん？ なんだ おまえ？\nそいつを かばおう ってのか？",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-101125-366-6677679142187514843",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "アクアだんの じゃまを する やつは\nこどもでも ようしゃ しねえ！",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-101126-661-10949859280086736633",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "こどもでも ようしゃ しねえ！\nしょうぶ しやがれ！",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-101200-880-10277502236246938436",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "battle_message",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "‥‥つ つよい じゃねーか！",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-101206-774-1789783699103407504",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "むむむ‥‥ アクアだんの\nじゃまを するとは なんて やつ！",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-101207-867-15267344235542739771",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "じゃまを するとは なんて やつ！\nもう いっかい しょうぶ しろ！",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-101209-464-4461514556508966348",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "‥‥と いいたい ところ だが\nもう てもちの ポケモンは いない",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-101211-024-14891073253506077856",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "それに カナズミ シティにも アクアだんが\nねらっている ものが あるからな！",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-101212-189-10942834168124327805",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "きょうは これぐらいに しといてやらぁ！",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      } ]
+    } ]
+  }, {
+    "name" : "case-20261119-101222-919-16100885312660060285",
+    "status" : "retained",
+    "translated" : 0,
+    "displayed" : 0,
+    "regions" : [ {
+      "type" : "field_dialog",
+      "status" : "recognized",
+      "units" : [ {
+        "raw" : "「カナズミにも ねらっている ものがある」\nとか いってたよね‥‥？",
+        "chinese" : null,
+        "reason" : "no_reviewed_visible_window",
+        "sourceQids" : [ ]
+      } ]
+    } ]
+  } ]
+}

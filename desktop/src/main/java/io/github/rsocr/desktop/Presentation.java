@@ -35,7 +35,11 @@ public final class Presentation {
     public Presentation(ObjectMapper mapper) throws IOException {
         cursors=new CursorPixels(mapper);
         for(var p:resource(mapper,"/presentation.json").get("profiles"))profiles.put(p.get("key").asText(),p);
-        for(var p:resource(mapper,"/ocr/regions.json").get("profiles"))layouts.put(p.get("key").asText(),p);
+        for(var p:OcrEngine.loadProfiles(mapper)) {
+            String key=p.get("key").asText();
+            layouts.put(key,p);
+            if(p.has("name"))profiles.put(key,p);
+        }
         resource(mapper,"/ocr/labels.json").get("labels").forEach(labels::add);
         for(var s:resource(mapper,"/ocr/sprites.json").get("groups"))sprites.put(s.get("id").asText(),s);
     }
@@ -49,7 +53,9 @@ public final class Presentation {
             String key=region.typeCandidates().getFirst();var profile=profiles.get(key);var layout=layouts.get(key);
             if(profile==null)throw new IllegalArgumentException("未知显示区域："+key);
             JsonNode variant=null;for(var v:profile.get("variants"))if(v.get("id").asText().equals(region.variant()))variant=v;
+            if(variant==null)for(var v:layout.get("variants"))if(v.get("id").asText().equals(region.variant()))variant=v;
             if(variant==null)throw new IllegalArgumentException("未知框体变体："+region.variant());
+            var rows=OcrEngine.rows(layout,variant);
             int[] b=region.logicalBox();Box clip=new Box(b[0],b[1],b[2],b[3]);
             // ROI bounds own/clamp text; only audited native allocation/contour bounds draw a frame.
             Box frame=box(variant.get("window_allocation_box"));
@@ -63,19 +69,23 @@ public final class Presentation {
                 }
                 if(c.font()==-2) {
                     boolean found=false;
-                    for(var row:layout.get("rows"))for(var s:row)if(s.has("sprite") && s.get("x").asInt()==c.x() && s.get("y").asInt()==c.y()) {
+                    for(var row:rows)for(var s:row)if(s.has("sprite") && s.get("x").asInt()==c.x() && s.get("y").asInt()==c.y()) {
                         var mask=sprites.get(s.get("sprite").asText()).get("templates").get(0).get("mask");
                         height=mask.size();width=mask.get(0).asText().length();found=true;
                     }
                     if(!found && c.candidates().contains("SEL")) { width=8;height=7; }
+                    if(!found && key.equals("bag_list") && c.raw().equals(OcrEngine.HIDDEN_MACHINE_BADGE))width=16;
                 }
                 runs.add(new Run(c.x(),c.y(),width,height,c.raw(),c.raw().contains("�")));
             }
             var pointers=new ArrayList<Pointer>();
             if(image!=null) {
                 var ys=new TreeSet<Integer>();
-                for(var row:layout.get("rows"))for(var s:row)if(s.has("font") && s.get("font").asInt()==3)ys.add(s.get("y").asInt());
-                for(int y:ys)for(int x=0;x<=232;x+=8)if(clip.contains(x+4,y+8) && cursors.arrow(image,x,y))pointers.add(new Pointer(x,y));
+                for(var row:rows)for(var s:row)if(s.has("font") && s.get("font").asInt()==3)ys.add(s.get("y").asInt());
+                for(int y:ys)for(int x=0;x<=232;x+=8)
+                    if(clip.contains(x+4,y+8)&&(BattleCursor.isBattleMenu(key)?
+                        cursors.battleArrow(image,key,x,y):cursors.arrow(image,x,y)))
+                        pointers.add(new Pointer(x,y));
             }
             var selections=image!=null && SummaryMoveSelection.isMoveList(key)?SummaryMoveSelection.outlines(image,clip):List.<Box>of();
             panels.add(new Panel(key,profile.get("name").asText(),clip,frame,profile.get("order").asInt(),region.rawOcr(),region.status(),List.copyOf(runs),List.copyOf(pointers),selections));

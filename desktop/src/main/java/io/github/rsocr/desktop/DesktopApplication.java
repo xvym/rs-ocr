@@ -58,6 +58,8 @@ public final class DesktopApplication extends Application {
     private String lastFailure="";
     private final Label bugReportStatus=new Label();
     private boolean savingBugReport;
+    private int pendingBugReports;
+    private final MissingTranslationReports missingTranslationReports=new MissingTranslationReports();
     // Finish an already requested report even if the window is closed while writing.
     private final ExecutorService reportWorker=Executors.newSingleThreadExecutor(r->new Thread(r,"rs-bugreport"));
 
@@ -162,7 +164,7 @@ public final class DesktopApplication extends Application {
                 Platform.runLater(()->{if(session.imageReady(generation,image))refresh();});
                 double gain=preset.equals("ngc-capture")?.82:.984;
                 var regions=engine.recognize(imageLayout.textImage(image,imageLayout.locate(image,gain),gain),gain);
-                var translated=translator.translate(regions);
+                var translated=translator.translate(regions,image);
                 double elapsed=(System.nanoTime()-started)/1_000_000.0;
                 Platform.runLater(()->{if(session.complete(generation,regions,elapsed)){imageTranslations=translated;refresh();}});
             } catch(Exception e) {Platform.runLater(()->{if(session.fail(generation,"无法识别："+e.getMessage())){lastFailure=BugReport.stackTrace(e);refresh();}});}
@@ -182,6 +184,7 @@ public final class DesktopApplication extends Application {
         previous.setDisable(index<=0);next.setDisable(index<0||index+1>=files.size());recognize.setDisable(index<0);stop.setDisable(view.phase()==ImageSession.Phase.IDLE||view.phase()==ImageSession.Phase.STOPPED);
         status.setText(view.message()+(view.phase()==ImageSession.Phase.READY?String.format(" · %d 个区域 · 离线处理 %.0f ms",panels.size(),view.elapsedMs()):""));
         try {diagnostics.setText(mapper.writerWithDefaultPrettyPrinter().writeValueAsString(Map.of("state",view.phase(),"generation",view.generation(),"rawRegions",view.regions(),"displayPanels",panels,"translation",imageTranslations==null?"":imageTranslations)));}catch(Exception e){diagnostics.setText(e.toString());}
+        if(view.phase()==ImageSession.Phase.READY)saveMissingTranslationReport();
     }
     private void refreshSources() {
         var selected=sources.getValue();
@@ -215,6 +218,7 @@ public final class DesktopApplication extends Application {
         var panels=livePresentation.stabilize(livePanels);
         result.show(null,panels,view.status());resultText.show(panels);
         if(livePresentation.needsRefresh())selectionRefresh.playFromStart();else selectionRefresh.stop();
+        saveMissingTranslationReport();
     }
     private void showMatchDiagnostics(TranslationSession.Frame frame,List<Presentation.Panel> panels) {
         String text=TranslationDiagnostics.describe(frame,panels,translationEngine);if(!text.equals(matchDiagnostics.getText()))matchDiagnostics.setText(text);
@@ -231,8 +235,19 @@ public final class DesktopApplication extends Application {
     }
     private void saveBugReport() {
         if(closing || savingBugReport)return;
+        saveBugReport(null);
+    }
+    private void saveMissingTranslationReport() {
+        if(closing)return;
+        var scope=new MissingTranslationReports.Scope(selectedGame(),profile.getSelectionModel().getSelectedIndex(),manualPlayer);
+        var request=missingTranslationReports.claim(scope,result.panels());
+        if(request!=null)saveBugReport(request);
+    }
+    private void saveBugReport(MissingTranslationReports.Request automatic) {
         var requested=java.time.Instant.now();var view=liveMode?liveView:null;var image=session.view();
         var context=new LinkedHashMap<String,Object>();var recognition=new LinkedHashMap<String,Object>();
+        context.put("trigger",automatic==null?"manual":"missing_translation");
+        if(automatic!=null)context.put("missingTranslation",automatic.panels());
         context.put("mode",liveMode?"live":"image");context.put("profileIndex",profile.getSelectionModel().getSelectedIndex());
         context.put("profile",profile.getValue());context.put("game",selectedGame());context.put("manualPlayer",manualPlayer);
         context.put("status",status.getText());context.put("lastFailure",lastFailure);
@@ -255,16 +270,16 @@ public final class DesktopApplication extends Application {
         recognition.put("translation",translated);var panels=List.copyOf(result.panels());recognition.put("displayPanels",panels);
         var frame=translated;var originalImage=raw;var normalizedImage=normalized;
         var metrics=liveMode?live.diagnosticReport():CompletableFuture.completedFuture(Map.<String,Object>of());
-        savingBugReport=true;bugReportStatus.setText("正在保存现场…");
+        pendingBugReports++;savingBugReport=true;bugReportStatus.setText(automatic==null?"正在保存现场…":"正在自动保存现场…");
         reportWorker.submit(()->{
             try {
                 Map<String,Object> report;
                 try {report=metrics.get(2,TimeUnit.SECONDS);}catch(Exception error){report=Map.of("unavailable",BugReport.stackTrace(error));}
                 var snapshot=new BugReport.Snapshot(requested,originalImage,normalizedImage,recognition,context,TranslationDiagnostics.describe(frame,panels,translationEngine));
                 Path saved=BugReport.write(BugReport.projectRoot(),snapshot,report);
-                Platform.runLater(()->{savingBugReport=false;bugReportStatus.setText("现场已保存");bugReportStatus.setTooltip(new Tooltip(saved.toString()));status.setText("现场已保存："+saved);});
+                Platform.runLater(()->{savingBugReport=--pendingBugReports>0;bugReportStatus.setText(automatic==null?"现场已保存":"现场已自动保存");bugReportStatus.setTooltip(new Tooltip(saved.toString()));if(automatic==null)status.setText("现场已保存："+saved);});
             } catch(Exception error) {
-                error.printStackTrace();Platform.runLater(()->{savingBugReport=false;bugReportStatus.setText("保存失败："+error.getMessage());});
+                error.printStackTrace();Platform.runLater(()->{savingBugReport=--pendingBugReports>0;if(automatic!=null)missingTranslationReports.failed(automatic);bugReportStatus.setText("保存失败："+error.getMessage());});
             }
         });
     }

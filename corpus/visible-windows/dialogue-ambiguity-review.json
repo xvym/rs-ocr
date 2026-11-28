@@ -1,0 +1,593 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "id": "what-happened",
+      "reason": "都在询问发生了什么，没有引用下一屏的馆长或研究室。",
+      "members": [
+        {
+          "qid": "rs.script.SlateportCity.SlateportCity_Text_165376",
+          "position": 0,
+          "start": 0,
+          "quote": "这里发生了什么？"
+        },
+        {
+          "qid": "rs.script.FallarborTown.FallarborTown_Text_16C7FF",
+          "position": 0,
+          "start": 0,
+          "quote": "怎么回事，怎么回事？"
+        }
+      ]
+    },
+    {
+      "id": "wally-greeting",
+      "reason": "满充打招呼并称呼当前屏上的玩家，感叹词不同，未涉及后续对战。",
+      "members": [
+        {
+          "qid": "rs.script.VictoryRoad_1F.VictoryRoad_1F_Text_19782B",
+          "position": 0,
+          "start": 0,
+          "quote": "满充：嗨！[玩家]！"
+        },
+        {
+          "qid": "rs.script.MauvilleCity.MauvilleCity_Text_165D50",
+          "position": 0,
+          "start": 0,
+          "quote": "满充：哦！嗨，[玩家]！"
+        },
+        {
+          "qid": "rs.script.VictoryRoad_1F.VictoryRoad_1F_Text_1979BA",
+          "position": 0,
+          "start": 0,
+          "quote": "满充：嗨！[玩家]！"
+        }
+      ]
+    },
+    {
+      "id": "briney-dewford",
+      "reason": "两段均是哈奇老人准备去武斗镇，起锚和招呼小皮留给后屏。",
+      "members": [
+        {
+          "qid": "rs.script.Route109.Route109_Text_16E159",
+          "position": 0,
+          "start": 0,
+          "quote": "哈奇老人：好嘞，出发去武斗镇！"
+        },
+        {
+          "qid": "rs.script.Route104_MrBrineysHouse.Route104_MrBrineysHouse_Text_191BFD",
+          "position": 0,
+          "start": 0,
+          "quote": "哈奇老人：武斗镇，我们来了！"
+        }
+      ]
+    },
+    {
+      "id": "berry-watering",
+      "reason": "两处完整日文相同，都是浇水后开了许多花，原译的浇水频率和强调语气表达不同。",
+      "members": [
+        {
+          "qid": "rs.script.Route110.UnknownString_816F5D7",
+          "position": 0,
+          "start": 0,
+          "quote": "我每天都给植物浇水。\\n它们开出了很多花。"
+        },
+        {
+          "qid": "rs.script.berries.Route111_Text_1C56F0",
+          "position": 0,
+          "start": 0,
+          "quote": "我给植株浇了好多好多水！\\n开了好多好多花！"
+        }
+      ]
+    },
+    {
+      "id": "berry-harvest",
+      "reason": "两处日文均指同一棵植物结了很多树果，区别是承接词和强调语气。",
+      "members": [
+        {
+          "qid": "rs.script.Route110.UnknownString_816F5D7",
+          "position": 1,
+          "start": 23,
+          "quote": "而且还结了很多树果。"
+        },
+        {
+          "qid": "rs.script.berries.Route111_Text_1C56F0",
+          "position": 1,
+          "start": 24,
+          "quote": "然后结了很多很多树果！"
+        }
+      ]
+    },
+    {
+      "id": "berry-gift",
+      "reason": "两处都在交给玩家同一屏未命名的东西，原译的礼貌表达不同。",
+      "members": [
+        {
+          "qid": "rs.script.Route110.UnknownString_816F5D7",
+          "position": 2,
+          "start": 35,
+          "quote": "给你！\\n你收下它吧！"
+        },
+        {
+          "qid": "rs.script.berries.Route111_Text_1C56F0",
+          "position": 2,
+          "start": 37,
+          "quote": "给你！\\n这个你可以收下！"
+        }
+      ]
+    },
+    {
+      "id": "gym-greeting",
+      "reason": "七个道馆共用问候和未来冠军称呼，当前只绑定画面上的玩家名。馆主、属性和道馆说明留到各自后屏。",
+      "members": [
+        {
+          "qid": "rs.script.DewfordTown_Gym.DewfordTown_Gym_Text_174D98",
+          "position": 0,
+          "start": 0,
+          "quote": "喂，未来的冠军[玩家]，\\n最近怎么样？"
+        },
+        {
+          "qid": "rs.script.LavaridgeTown_Gym_1F.LavaridgeTown_Gym_1F_Text_176312",
+          "position": 0,
+          "start": 0,
+          "quote": "嘿，未来的冠军[玩家]，\\n最近怎么样？"
+        },
+        {
+          "qid": "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17AB96",
+          "position": 0,
+          "start": 0,
+          "quote": "喂，未来的冠军[玩家]，\\n最近怎么样？"
+        },
+        {
+          "qid": "rs.script.MauvilleCity_Gym.MauvilleCity_Gym_Text_180815",
+          "position": 0,
+          "start": 0,
+          "quote": "喂，未来的冠军\\n[玩家]，最近怎么样？"
+        },
+        {
+          "qid": "rs.script.FortreeCity_Gym.FortreeCity_Gym_Text_18589C",
+          "position": 0,
+          "start": 0,
+          "quote": "哟，未来的冠军[玩家]，\\n最近怎么样啊？"
+        },
+        {
+          "qid": "rs.script.MossdeepCity_Gym.MossdeepCity_Gym_Text_18C7E3",
+          "position": 0,
+          "start": 0,
+          "quote": "哟，未来的冠军[玩家]，\\n最近怎么样啊？"
+        },
+        {
+          "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_1F_Text_18E8A5",
+          "position": 0,
+          "start": 0,
+          "quote": "哟！最近怎么样，未来的冠军[玩家]？"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-judge-rating",
+      "reason": "两处都评价表现一般，未提及后页追加的宝可方块建议。",
+      "members": [
+        {
+          "qid": "rs.script.PacifidlogTown_House2.PacifidlogTown_House2_Text_1791CA",
+          "position": 0,
+          "start": 0,
+          "quote": "嗯...\\n不算差，但也不算好。"
+        },
+        {
+          "qid": "rs.script.SlateportCity_PokemonFanClub.SlateportCity_PokemonFanClub_Text_17DA5C",
+          "position": 0,
+          "start": 0,
+          "quote": "嗯...不算太差，\\n但也没多出色..."
+        }
+      ]
+    },
+    {
+      "id": "pokemon-judge-effort",
+      "reason": "两处都建议训练家付出更多努力，采用没有补充具体方式的原译。",
+      "members": [
+        {
+          "qid": "rs.script.PacifidlogTown_House2.PacifidlogTown_House2_Text_1791CA",
+          "position": 1,
+          "start": 18,
+          "quote": "作为训练家，\\n你需要更加努力。"
+        },
+        {
+          "qid": "rs.script.SlateportCity_PokemonFanClub.SlateportCity_PokemonFanClub_Text_17DA5C",
+          "position": 1,
+          "start": 22,
+          "quote": "作为训练家，你该在培育上\\n倾注更多的心血才行！"
+        }
+      ]
+    },
+    {
+      "id": "coin-quiz-retry",
+      "reason": "两个候选都明确进入猜硬币的下一回合，区别是是否把要求选择明说。首次询问仍需用前一屏区分。",
+      "members": [
+        {
+          "qid": "rs.script.FortreeCity_House2.FortreeCity_House2_Text_186455",
+          "position": 2,
+          "start": 12,
+          "quote": "我们再试一次。\\p我把硬币藏在了哪只手里？\\n是右手还是左手？选一个吧！"
+        },
+        {
+          "qid": "rs.script.FortreeCity_House2.FortreeCity_House2_Text_1863F6",
+          "position": 2,
+          "start": 11,
+          "quote": "我们再试一次。\\p我把硬币藏在了哪只手里？\\n是右手还是左手？"
+        }
+      ]
+    },
+    {
+      "id": "contest-four-player-desk",
+      "reason": "两处均说明这里只受理四人的华丽大赛登记，组队和通行证要求在后屏分别处理。",
+      "members": [
+        {
+          "qid": "rs.script.LilycoveCity_ContestLobby.LilycoveCity_ContestLobby_Text_18848C",
+          "position": 0,
+          "start": 0,
+          "quote": "我只为宝可梦华丽大赛\\n同时登记四位玩家。"
+        },
+        {
+          "qid": "rs.script.contest_hall.LilycoveCity_ContestLobby_Text_1A63F4",
+          "position": 0,
+          "start": 0,
+          "quote": "我只接受四位已连接玩家的\\n宝可梦华丽大赛报名申请。"
+        }
+      ]
+    },
+    {
+      "id": "grandson-challenging-champion",
+      "reason": "两个脚本连续滚动后都在询问孙子是否正挑战联盟冠军，两处仅主语承接和语气不同。",
+      "members": [
+        {
+          "qid": "rs.script.Route111_WinstrateFamilysHouse.Route111_WinstrateFamilysHouse_Text_192334",
+          "position": 1,
+          "start": 0,
+          "quote": "我的孙子现在一定在\\n挑战宝可梦联盟冠军了。"
+        },
+        {
+          "qid": "rs.script.Route111_WinstrateFamilysHouse.Route111_WinstrateFamilysHouse_Text_192219",
+          "position": 4,
+          "start": 64,
+          "quote": "他现在一定已经在挑战\\n宝可梦联盟冠军了。"
+        }
+      ]
+    },
+    {
+      "id": "grandson-possibly-champion",
+      "reason": "两处都猜测孙子可能已经当上冠军，原译只在推测的引入语上不同。",
+      "members": [
+        {
+          "qid": "rs.script.Route111_WinstrateFamilysHouse.Route111_WinstrateFamilysHouse_Text_192334",
+          "position": 2,
+          "start": 24,
+          "quote": "照我孙子的实力，\\n他没准已经当上冠军了！"
+        },
+        {
+          "qid": "rs.script.Route111_WinstrateFamilysHouse.Route111_WinstrateFamilysHouse_Text_192219",
+          "position": 5,
+          "start": 87,
+          "quote": "照我对他的了解，他没准已经\\n当上冠军了！"
+        }
+      ]
+    },
+    {
+      "id": "grunt-laughter",
+      "reason": "五个脚本在此只显示同一段笑声，后续陨石、老大和对战信息未纳入译文。",
+      "members": [
+        {
+          "qid": "rs.script.MeteorFalls_1F_1R.MeteorFalls_1F_1R_Text_193237",
+          "position": 0,
+          "start": 0,
+          "quote": "嘿嘿嘿！"
+        },
+        {
+          "qid": "rs.script.AquaHideout_B2F.AquaHideout_B2F_Text_197162",
+          "position": 0,
+          "start": 0,
+          "quote": "嘿嘿嘿！"
+        },
+        {
+          "qid": "rs.script.AquaHideout_B2F.AquaHideout_B2F_Text_1971AE",
+          "position": 0,
+          "start": 0,
+          "quote": "哈哈哈！"
+        },
+        {
+          "qid": "rs.script.aqua_chimney.MtChimney_Text_1B3239",
+          "position": 0,
+          "start": 0,
+          "quote": "哈哈哈！"
+        },
+        {
+          "qid": "rs.script.magma_chimney.MtChimney_Text_1B3C07",
+          "position": 0,
+          "start": 0,
+          "quote": "哈哈哈！"
+        }
+      ]
+    },
+    {
+      "id": "introduce-player-before-team-leader",
+      "reason": "两段都复述玩家名字，首领身份要到下一屏才出现。",
+      "members": [
+        {
+          "qid": "rs.script.MeteorFalls_1F_1R.MeteorFalls_1F_1R_Text_1933EC",
+          "position": 2,
+          "start": 56,
+          "quote": "哦，原来你是[玩家][占位符]。"
+        },
+        {
+          "qid": "rs.script.MeteorFalls_1F_1R.MeteorFalls_1F_1R_Text_193584",
+          "position": 2,
+          "start": 56,
+          "quote": "好吧，原来你是[玩家][占位符]。"
+        }
+      ]
+    },
+    {
+      "id": "prototype-thanks",
+      "reason": "样片两段共用到场致谢，日文未限定听众人数，采用未添加人数的原译。",
+      "members": [
+        {
+          "qid": "rs.script.Route104_Prototype.Route104_Prototype_Text_19B267",
+          "position": 0,
+          "start": 0,
+          "quote": "谢谢今天能来！"
+        },
+        {
+          "qid": "rs.script.Route104_Prototype.Route104_Prototype_Text_19B2E9",
+          "position": 0,
+          "start": 0,
+          "quote": "谢谢你们今天能来！"
+        }
+      ]
+    },
+    {
+      "id": "interview-acceptance",
+      "reason": "两段都是先确认对方愿意再道谢，下一屏各自的采访内容没有纳入。",
+      "members": [
+        {
+          "qid": "rs.script.tv.BattleTower_Lobby_Text_1A7823",
+          "position": 0,
+          "start": 0,
+          "quote": "你会吗？真的吗？\\n谢谢！"
+        },
+        {
+          "qid": "rs.script.gabby_and_ty.Route111_Text_1AC40F",
+          "position": 0,
+          "start": 0,
+          "quote": "你愿意吗？\\n谢谢你！"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-news-intro",
+      "reason": "六个节目开头的字面原译一致，区别是已核对的两个分句保存为一处还是两处。",
+      "members": [
+        {
+          "qid": "rs.script.pokemon_news.gTVNewsText_EnergyGuru3",
+          "position": 0,
+          "start": 0,
+          "quote": "大家好！\\n现在是“宝可梦新闻”时间。"
+        },
+        {
+          "qid": "rs.script.pokemon_news.gTVNewsText_EnergyGuru2",
+          "position": 0,
+          "start": 0,
+          "quote": "大家好！\\n现在是“宝可梦新闻”时间。"
+        },
+        {
+          "qid": "rs.script.pokemon_news.gTVNewsText_GameCorner2",
+          "position": 0,
+          "start": 0,
+          "quote": "大家好！\\n现在是“宝可梦新闻”时间。"
+        },
+        {
+          "qid": "rs.script.pokemon_news.gTVNewsText_GameCorner3",
+          "position": 0,
+          "start": 0,
+          "quote": "大家好！\\n现在是“宝可梦新闻”时间。"
+        },
+        {
+          "qid": "rs.script.pokemon_news.gTVNewsText_LilycoveDepartment2",
+          "position": 0,
+          "start": 0,
+          "quote": "大家好！\\n现在是“宝可梦新闻”时间。"
+        },
+        {
+          "qid": "rs.script.pokemon_news.gTVNewsText_LilycoveDepartment3",
+          "position": 0,
+          "start": 0,
+          "quote": "大家好！\\n现在是“宝可梦新闻”时间。"
+        },
+        {
+          "qid": "rs.script.tv.gTVPokemonOutbreakText",
+          "position": 0,
+          "start": 0,
+          "quote": "大家好！\\n又到了宝可梦新闻时间。"
+        },
+        {
+          "qid": "rs.script.pokemon_news.gTVNewsText_EnergyGuru1",
+          "position": 0,
+          "start": 0,
+          "quote": "大家好！\\n又到了“宝可梦新闻”时间。"
+        },
+        {
+          "qid": "rs.script.pokemon_news.gTVNewsText_GameCorner1",
+          "position": 0,
+          "start": 0,
+          "quote": "大家好！\\n现在是“宝可梦新闻”时间。"
+        },
+        {
+          "qid": "rs.script.pokemon_news.gTVNewsText_LilycoveDepartment1",
+          "position": 0,
+          "start": 0,
+          "quote": "大家好！\\n现在是“宝可梦新闻”时间。"
+        }
+      ]
+    },
+    {
+      "id": "department-store-slogan",
+      "reason": "店外牌子与电视宣传用同一日文广告词，原译字面相同，仅有引号差异。",
+      "members": [
+        {
+          "qid": "rs.script.pokemon_news.gTVUnusedText_LilycoveDepartment",
+          "position": 0,
+          "start": 0,
+          "quote": "商品琳琅满目，令人兴奋不已！\\p在这里，\\n你定能找到你所想要！"
+        },
+        {
+          "qid": "rs.script.LilycoveCity.LilycoveCity_Text_168FF3",
+          "position": 1,
+          "start": 6,
+          "quote": "“商品琳琅满目，令人兴奋不已！\\p“在这里，\\n你定能找到你所想要！”"
+        }
+      ]
+    },
+    {
+      "id": "archie-recognizes-player",
+      "reason": "两屏都是水梧桐再次认出玩家，结尾感叹号和省略号不同，后续行动未纳入。",
+      "members": [
+        {
+          "qid": "rs.script.aqua_summit.UnknownString_81B52B0",
+          "position": 0,
+          "start": 0,
+          "quote": "水梧桐：又是你这小鬼..."
+        },
+        {
+          "qid": "rs.script.aqua_chimney.MtChimney_Text_1B2ED9",
+          "position": 0,
+          "start": 0,
+          "quote": "水梧桐：又是你这小鬼！"
+        }
+      ]
+    },
+    {
+      "id": "teams-warning",
+      "reason": "两段都是叫玩家别妨碍他们，海洋与陆地计划各留在后屏。",
+      "members": [
+        {
+          "qid": "rs.script.aqua_chimney.MtChimney_Text_1B3470",
+          "position": 0,
+          "start": 0,
+          "quote": "别碍我们的事，好吗？"
+        },
+        {
+          "qid": "rs.script.magma_chimney.MtChimney_Text_1B3E1F",
+          "position": 0,
+          "start": 0,
+          "quote": "别挡我们的路，好吗？"
+        }
+      ]
+    },
+    {
+      "id": "balance-warning",
+      "reason": "两个脚本都说维持失衡将有未知后果，未涉及下一屏各自的宝珠。",
+      "members": [
+        {
+          "qid": "rs.script.aqua_summit.UnknownString_81B56AB",
+          "position": 1,
+          "start": 10,
+          "quote": "如果平衡无法恢复，\\n不知道会发生什么。"
+        },
+        {
+          "qid": "rs.script.magma_summit.MtPyre_Summit_Text_1B62E7",
+          "position": 1,
+          "start": 10,
+          "quote": "如果平衡无法恢复，\\n谁也不知道会发生什么。"
+        }
+      ]
+    },
+    {
+      "id": "berry-resignation",
+      "reason": "同一声无奈，两条原译只差“这”和“这样”及换行。",
+      "members": [
+        {
+          "qid": "rs.script.pokeblocks.FallarborTown_ContestLobby_Text_1B74B4",
+          "position": 1,
+          "start": 13,
+          "quote": "嗯，这可不行，对吧？"
+        },
+        {
+          "qid": "rs.script.pokeblocks.FallarborTown_ContestLobby_Text_1B704A",
+          "position": 0,
+          "start": 0,
+          "quote": "嗯，\\n这样可不行，对吧？"
+        }
+      ]
+    },
+    {
+      "id": "swimmer-with-brother",
+      "reason": "两句都在抱怨到了海边却和弟弟在一起，“海里”和“海上”都来自同一场景的原译。",
+      "members": [
+        {
+          "qid": "rs.script.trainers.Route124_Text_1C0D1F",
+          "position": 1,
+          "start": 9,
+          "quote": "我是在这片海上，但谁陪着我呢？\\n是我的弟弟！"
+        },
+        {
+          "qid": "rs.script.trainers.Route124_Text_1C0ABD",
+          "position": 1,
+          "start": 9,
+          "quote": "我是在这片海里，但谁陪着我呢？\\n是我的弟弟！"
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "from": "rs.script.FortreeCity_House2.FortreeCity_House2_Text_186360",
+      "to": "rs.script.FortreeCity_House2.FortreeCity_House2_Text_1863F6",
+      "evidence": "https://raw.githubusercontent.com/pret/pokeruby/master/data/maps/FortreeCity_House2/scripts.inc#L7-L11"
+    },
+    {
+      "from": "rs.script.FortreeCity_House2.FortreeCity_House2_Text_1863F6",
+      "to": "rs.script.FortreeCity_House2.FortreeCity_House2_Text_186455",
+      "evidence": "https://raw.githubusercontent.com/pret/pokeruby/master/data/maps/FortreeCity_House2/scripts.inc#L11-L15"
+    },
+    {
+      "from": "rs.script.cable_club.OldaleTown_PokemonCenter_2F_Text_1A4510",
+      "to": "rs.script.cable_club.OldaleTown_PokemonCenter_2F_Text_1A4B59",
+      "evidence": "2026-11-19 01:20:16 capture: declining the Colosseum prompt immediately displays this Cable Club farewell."
+    },
+    {
+      "from": "rs.script.cable_club.OldaleTown_PokemonCenter_2F_Text_1A457E",
+      "to": "rs.script.cable_club.OldaleTown_PokemonCenter_2F_Text_1A4B59",
+      "evidence": "2026-11-19 01:20:26 capture: declining the Trade Center prompt immediately displays this Cable Club farewell."
+    },
+    {
+      "from": "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A1B0",
+      "to": "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17A2A4",
+      "evidence": "2026-11-19 01:24:53 capture: Norman opens his advice directly after Wally leaves the Petalburg Gym."
+    },
+    {
+      "from": "rs.script.LavaridgeTown.LavaridgeTown_Text_16C174",
+      "to": "rs.script.LavaridgeTown.LavaridgeTown_Text_16C33C",
+      "evidence": "2026-11-19 00:51:49 capture: declining the Egg immediately displays the woman's reply."
+    },
+    {
+      "from": "rs.script.Route103.Route103_Text_16D57A",
+      "to": "rs.script.Route103.Route103_Text_16D5B6",
+      "evidence": "2026-11-19 01:05:43 capture: May greets the player immediately after listing Route 103 species."
+    },
+    {
+      "from": "rs.script.mystery_event_club.PetalburgCity_PokemonCenter_1F_Text_1B1D10",
+      "to": "rs.script.mystery_event_club.PetalburgCity_PokemonCenter_1F_Text_1B1FA3",
+      "evidence": "2026-11-19 01:19:36 capture: declining the request for a profile immediately displays this response."
+    }
+  ],
+  "introTransitions": [
+    {
+      "from": "rs.script.birch_speech.gBirchSpeech_WhatsYourName",
+      "to": "rs.script.birch_speech.gBirchSpeech_SoItsPlayer",
+      "evidence": "2026-11-19 00:55:50 capture: Birch confirms the entered player name after the naming prompt."
+    },
+    {
+      "from": "rs.script.birch_speech.gBirchSpeech_SoItsPlayer",
+      "to": "rs.script.birch_speech.gBirchSpeech_AhOkayYouArePlayer",
+      "evidence": "2026-11-19 00:55:53 capture: Birch acknowledges the confirmed name before explaining the move to Littleroot."
+    }
+  ]
+}

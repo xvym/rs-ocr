@@ -11,9 +11,13 @@ public final class PixelFont {
     private final List<Glyph> glyphs;
 
     public PixelFont(ObjectMapper mapper) throws IOException {
-        try(var in=PixelFont.class.getResourceAsStream("/ocr/fonts.json")) {
-            glyphs=List.of(mapper.treeToValue(mapper.readTree(in).get("glyphs"),Glyph[].class));
+        var all=new ArrayList<Glyph>();
+        for(String resource:List.of("/ocr/fonts.json","/ocr/expanded-fonts.json")) {
+            try(var in=PixelFont.class.getResourceAsStream(resource)) {
+                all.addAll(List.of(mapper.treeToValue(mapper.readTree(in).get("glyphs"),Glyph[].class)));
+            }
         }
+        glyphs=List.copyOf(all);
     }
 
     public Match match(int font, int[] rows, int width) {
@@ -21,12 +25,24 @@ public final class PixelFont {
         var candidates=new ArrayList<String>();
         int mask=(255 << (8-width)) & 255;
         for(var g:glyphs) if(g.font()==font) {
-            int distance=0;
-            for(int y=0;y<16;y++) distance+=Integer.bitCount((rows[y]^g.rows()[y]) & mask);
+            int distance=distance(g,rows,mask);
             if(distance<best) { second=best;best=distance;candidates.clear();candidates.add(g.text()); }
             else if(distance==best) { if(!candidates.contains(g.text())) candidates.add(g.text()); }
             else second=Math.min(second,distance);
         }
         return new Match(List.copyOf(candidates),best,second);
+    }
+
+    int distanceTo(int font,int[] rows,int width,String text) {
+        int mask=(255 << (8-width)) & 255,best=129;
+        for(var glyph:glyphs)if(glyph.font()==font&&glyph.text().equals(text))
+            best=Math.min(best,distance(glyph,rows,mask));
+        return best;
+    }
+
+    private static int distance(Glyph glyph,int[] rows,int mask) {
+        int distance=0;
+        for(int y=0;y<16;y++)distance+=Integer.bitCount((rows[y]^glyph.rows()[y]) & mask);
+        return distance;
     }
 }

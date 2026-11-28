@@ -61,7 +61,7 @@
       }
     }
   ],
-  "glyph_count": 979,
+  "glyph_count": 983,
   "identical_foreground_groups": {
     "3": [
       [
@@ -113,5 +113,6 @@
     ]
   },
   "runtime_resource_sha256": "65d01cd335908c4c0fd8532a8f984b1d2dfaab933b78164fce34242ef5290f46",
+  "expanded_resource_sha256": "dd8c06e32497c52acd24061d59cb2095e7a5a90bd0d1df9dd5cb47135a396e6f",
   "boundary": "ROM-byte identity verifies shared assets and tile map; Unicode assignments are a development proposal pending independent review. No test transcriptions used."
 }

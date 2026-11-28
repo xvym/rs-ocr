@@ -3,11 +3,20 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
-import {read,sha256} from './corpus_common.mjs';
+import {csv,parseCsv,read,sha256} from './corpus_common.mjs';
 import {loadS6Probe} from './s6_corpus_probe.mjs';
 import {loadVisibleReview,compileVisibleWindows,validateVisibleWindows,S6VisibleWindowProbe,verifyFiles,renderOriginalQuote} from './s6_visible_windows.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),json=p=>JSON.parse(read(path.join(root,p))),checks=[];
 const check=(name,fn)=>{fn();checks.push({name,passed:true});console.log('PASS '+name);};
+function frozenOutputHash(file) {
+ const bytes=fs.readFileSync(file);
+ if(!file.endsWith('.csv'))return sha256(bytes);
+ // Quoted values contain LF while record boundaries contain CRLF. Git may
+ // normalize both on checkout. Recreate the producer's exact CSV format.
+ const text=bytes.toString('utf8').replaceAll('\r\n','\n');
+ const columns=text.replace(/^\uFEFF/,'').split('\n',1)[0].split(',').map(column=>column.slice(1,-1));
+ return sha256(Buffer.from(csv(parseCsv(text),columns)));
+}
 const reference=json('corpus/visible-windows/reference.json'),compiled=json('outputs/s6-corpus/visible-windows.json'),{visibleProbe}=loadS6Probe(root),summary=json('reports/s6-visible-windows/summary.json');
 const fixtures=reference.regions.flatMap(r=>r.units.map(u=>({...u,type:r.typeCandidates[0],regionId:r.id})));
 const fixture=id=>fixtures.find(u=>u.decisionId===id);
@@ -72,7 +81,7 @@ check('Changed original Chinese, invalid ranges, injected controls, duplicate ru
 check('Frozen reference and evaluation manifests bind current sources, decisions and implementations without old model gold',()=>{
  const frozen=json('corpus/visible-windows/freeze-manifest.json'),run=json('reports/s6-visible-windows/run-manifest.json');
  for(const [manifest,directory] of [[frozen,'corpus/visible-windows'],[run,'reports/s6-visible-windows']]){
-  verifyFiles(root,[...manifest.inputs,...manifest.implementation]);for(const f of manifest.outputs)assert.equal(sha256(fs.readFileSync(path.join(root,directory,f.file))),f.sha256);
+  verifyFiles(root,[...manifest.inputs,...manifest.implementation]);for(const f of manifest.outputs)assert.equal(frozenOutputHash(path.join(root,directory,f.file)),f.sha256,f.file);
  }
  assert.equal(summary.baselineGatePassed,true);assert.equal(summary.fullFirstEditionChineseGatePassed,false);assert.equal(summary.S6Complete,false);assert.equal(summary.independentReview,false);
 });
@@ -85,7 +94,8 @@ check('Repeated full actual-input evaluation reproduces the fixed baseline and a
  const output='.tools/visible-window-evaluation';execFileSync(process.execPath,['tools/evaluate_visible_windows.mjs','--gate','--out',output],{cwd:root,maxBuffer:1024*1024});
  const manifest=json('reports/s6-visible-windows/run-manifest.json');
  // Review URLs are relative to the output directory, so compare semantic JSON/CSV and manifests by their declared evidence.
- for(const file of ['summary.json','evaluation.json','units.csv','remaining.csv','variable-binding-audit.json'])assert.equal(sha256(fs.readFileSync(path.join(root,output,file))),sha256(fs.readFileSync(path.join(root,'reports/s6-visible-windows',file))),file);
+ for(const file of ['summary.json','evaluation.json','units.csv','remaining.csv','variable-binding-audit.json'])
+  assert.equal(frozenOutputHash(path.join(root,output,file)),manifest.outputs.find(entry=>entry.file===file).sha256,file);
  const html=read(path.join(root,'reports/s6-visible-windows/review.html'));assert.equal((html.match(/<article /g)||[]).length,579);new Function(html.match(/<script>([\s\S]*?)<\/script>/)[1]);
  for(const match of html.matchAll(/(?:href|src)="([^"]+)"/g))assert.ok(fs.existsSync(path.resolve(root,'reports/s6-visible-windows',match[1])),match[1]);
 });

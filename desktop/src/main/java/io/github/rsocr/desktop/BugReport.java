@@ -60,14 +60,14 @@ public final class BugReport {
         try(var manifest=BugReport.class.getResourceAsStream("/translation/manifest.json")) {
             if(manifest!=null)Files.copy(manifest,folder.resolve("translation-manifest.json"));
         }
-        Files.writeString(folder.resolve("README.txt"),"F1 diagnostic snapshot\n"
+        Files.writeString(folder.resolve("README.txt"),"Diagnostic snapshot (manual F1 or automatic missing translation)\n"
             +"original.png: unmodified captured window/input pixels, before crop and normalization (if available).\n"
             +"normalized.png: normalized game image used for layout/OCR (if available).\n"
-            +"recognition.json: OCR regions, translation results and actually displayed panels at keypress.\n"
+            +"recognition.json: OCR regions, translation results and actually displayed panels at request time.\n"
             +"context.json: settings, frame/session IDs, mapping, stability, errors and runtime information.\n"
             +"matching.txt: translation matching explanation. threads.txt: background thread stacks at save time.\n"
             +"stdout/stderr.log: last 1 MiB of this process's redirected logs, when configured.\n"
-            +"Metrics and thread stacks are collected after the keypress; frame data is the published UI snapshot.\n"
+            +"Metrics and thread stacks are collected after the request; frame data is the published UI snapshot.\n"
             +"Pending regions are preserved as pending; saving does not run OCR again.\n",StandardCharsets.UTF_8);
         Files.delete(folder.resolve("INCOMPLETE.txt"));return folder;
     }

@@ -65,7 +65,7 @@ public final class LiveSession implements AutoCloseable {
             status="区域已校准，等待新帧…";lastFrame=-1;emit();
         });
     }
-    private void invalidate() {mapping=null;normalized=null;previousPixels=null;lastFrame=-1;state.reset(active,++mappingGeneration);}
+    private void invalidate() {mapping=null;normalized=null;previousPixels=null;lastFrame=-1;state.reset(active,++mappingGeneration);if(translations!=null)translations.resetLayout();}
     private void release() {
         if(capture!=null){capture.close();capture=null;}invalidate();captured=null;lastPoll=null;revision=-1;if(translations!=null)translations.reset();
     }
@@ -117,7 +117,7 @@ public final class LiveSession implements AutoCloseable {
         if(lastPoll!=null)detail+="\n捕获代次="+lastPoll.revision()+" 帧="+lastPoll.frameId()+" DPI="+lastPoll.dpi()+"\n原生接收="+lastPoll.frameArrivalNanos()+" 采样="+lastPoll.sampleTimeNanos();
         detail+="\n状态="+state.counts();
         if(!lastFailure.isEmpty())detail+="\n"+lastFailure;
-        var translated=translations==null?null:translations.translate(snapshot.regions());
+        var translated=translations==null?null:translations.translate(snapshot.regions(),normalized);
         listener.accept(new View(active,sequence.incrementAndGet(),revision,lastPoll==null?-1:lastPoll.frameId(),status,normalized,captured,mapping,snapshot.regions(),snapshot.ready(),detail,translated));
     }
     public void displayed(View view,long now) {if(view.session()==selected.get())for(var ready:view.ready())if(state.current(ready.key()))metrics.displayed(ready,now,view.translations());}
@@ -125,6 +125,7 @@ public final class LiveSession implements AutoCloseable {
         var report=new LinkedHashMap<String,Object>(metrics.report(state.counts()));
         report.put("sourceWindow",window);report.put("currentMapping",mapping);report.put("profileIndex",profile);report.put("pollIntervalMs",16);
         report.put("stabilityWaitMs",TimeUnit.NANOSECONDS.toMillis(LiveState.STABILITY_NANOS));
+        if(translations!=null)report.put("dialogueHistory",translations.dialogueDiagnostics());
         report.put("stabilityPolicy","Wait until every visible text region is unchanged for 150ms before whole-frame OCR. Background animation and recognized cursor/wait-arrow pixels do not reset text stability. Timing includes stability wait; pixel stability does not prove sentence completion.");return report;
     }
     /** Read capture-owned fields on their owner, rather than racing the next poll. */

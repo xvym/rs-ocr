@@ -2,6 +2,7 @@ package io.github.rsocr.desktop.capture;
 
 import io.github.rsocr.OcrEngine.*;
 import io.github.rsocr.OcrEngine;
+import io.github.rsocr.TextBoxFade;
 import io.github.rsocr.desktop.CursorPixels;
 import io.github.rsocr.desktop.BattleCursor;
 import io.github.rsocr.desktop.SummaryMoveSelection;
@@ -17,6 +18,7 @@ import java.util.*;
 public final class LiveLayout {
     private record Detected(JsonNode profile,JsonNode variant,double score) {}
     private final JsonNode profiles;
+    private final TextBoxFade textBoxFade;
     private final CursorPixels cursors;
     private final BattleCursor cursor;
     private final SummaryTrainerName trainerName;
@@ -26,11 +28,10 @@ public final class LiveLayout {
 
     public LiveLayout(ObjectMapper mapper) throws IOException {
         cursors=new CursorPixels(mapper);
-        cursor=new BattleCursor(mapper);
+        cursor=new BattleCursor(cursors);
         trainerName=new SummaryTrainerName(mapper);
-        try(var in=OcrEngine.class.getResourceAsStream("/ocr/regions.json")) {
-            profiles=mapper.readTree(in).get("profiles");
-        }
+        profiles=OcrEngine.loadProfiles(mapper);
+        textBoxFade=new TextBoxFade(profiles);
         try(var in=OcrEngine.class.getResourceAsStream("/ocr/labels.json")) {
             var resource=mapper.readTree(in);
             for(var label:resource.get("labels")) labels.put(label.get("id").asText(),label);
@@ -43,6 +44,7 @@ public final class LiveLayout {
 
     public BufferedImage textImage(BufferedImage image,List<Region> regions) {return textImage(image,regions,.984);}
     public BufferedImage textImage(BufferedImage image,List<Region> regions,double gain) {
+        image=textBoxFade.recover(image,gain);
         return trainerName.textImage(cursor.textImage(SummaryMoveSelection.detectorImage(image,profiles,gain),regions),regions,profiles,gain);
     }
 
@@ -84,6 +86,7 @@ public final class LiveLayout {
 
     public List<Region> locate(BufferedImage image,double gain) {
         if(image.getWidth()!=240 || image.getHeight()!=160) throw new IllegalArgumentException("识别器输入必须是 240×160。");
+        image=textBoxFade.recover(image,gain);
         image=SummaryMoveSelection.detectorImage(image,profiles,gain);
         var detected=new ArrayList<Detected>();
         for(var p:profiles) {
@@ -100,23 +103,31 @@ public final class LiveLayout {
             if(bestScore>=.92) detected.add(new Detected(p,best,bestScore));
         }
         // Upper windows can cover a border without covering the list text.
-        // Recheck only audited combinations, excluding those fixed pixels.
+        // Recheck only declared occlusions, excluding those fixed pixels.
         for(var p:profiles) {
-            String key=p.get("key").asText();
-            if(!Set.of("bag_list","block_list").contains(key) || detected.stream().anyMatch(d->d.profile()==p))continue;
+            if(!p.has("detection_occluders") || detected.stream().anyMatch(d->d.profile()==p))continue;
             var covered=new ArrayList<int[]>();
-            for(var d:detected) if(Set.of("field_dialog","bag_action").contains(d.profile().get("key").asText()))covered.add(box(d.variant().get("detection_roi")));
+            for(var d:detected) for(var occluder:p.get("detection_occluders"))
+                if(occluder.equals(d.profile().get("key")))covered.add(box(d.variant().get("detection_roi")));
             if(covered.isEmpty())continue;
+            for(var extra:p.path("covered_detection_ignores"))covered.add(box(extra));
             JsonNode best=null;double bestScore=0;
             for(var v:p.get("variants")) { double s=score(image,v,gain,covered);if(s>bestScore) {best=v;bestScore=s;} }
-            if(bestScore>=.92)detected.add(new Detected(p,best,bestScore));
+            if(bestScore>=.92) {
+                int before=detected.size();
+                for(int i=0;i<detected.size();i++)if(detected.get(i).profile().path("requires_region").equals(p.path("key"))) {
+                    before=i;
+                    break;
+                }
+                detected.add(before,new Detected(p,best,bestScore));
+            }
         }
         // Shared physical panels retain all valid purpose candidates.
         var results=new ArrayList<Region>();
         var used=new HashSet<String>();
         for(var d:detected) {
             String key=d.profile().get("key").asText();
-            if(used.contains(key)) continue;
+            if(used.contains(key)||!OcrEngine.requiredRegionPresent(d.profile(),results)) continue;
             if(key.equals("blender_message") && detected.stream().anyMatch(v->v.profile().get("key").asText().equals("battle_moves")) &&
                     detected.stream().anyMatch(v->v.profile().get("key").asText().equals("battle_move_meta")))continue;
             if(key.equals("block_flavors") && detected.stream().noneMatch(v->v.profile().get("key").asText().equals("block_title")))continue;
@@ -167,7 +178,9 @@ public final class LiveLayout {
         var bytes=new ByteArrayOutputStream();
         String variant=SummaryMoveSelection.isMoveList(key)?region.variant().replace("_selection",""):region.variant();
         bytes.writeBytes((variant+":"+region.typeCandidates()).getBytes(java.nio.charset.StandardCharsets.UTF_8));
-        for(var segment:profile.get("rows"))for(var block:segment) {
+        JsonNode geometry=null;
+        for(var candidate:profile.get("variants"))if(candidate.path("id").asText().equals(region.variant()))geometry=candidate;
+        for(var segment:OcrEngine.rows(profile,geometry))for(var block:segment) {
             int left,top,width,height;String mode;String labelId=null,spriteId=null;
             JsonNode spriteValid=null;
             if(block.has("font")) {
@@ -177,6 +190,7 @@ public final class LiveLayout {
                     int[] b=other.logicalBox();if(left>=b[0] && left+width<=b[0]+b[2] && top>=b[1] && top+height<=b[1]+b[3])covered=true;
                 }
                 if(covered)continue;
+                if(key.equals("bag_list")&&left==120&&width==112)bytes.write(io.github.rsocr.OcrEngine.hasHiddenMachineBadge(image,left,top)?1:0);
                 mode=block.get("color").asText();if(mode.equals("gender") && gain>=.9)mode="gender_gba";
             } else if(block.has("label")) {
                 labelId=block.get("label").asText();var label=labels.get(labelId);int[] b=box(label.get("box"));
@@ -189,9 +203,10 @@ public final class LiveLayout {
             var ignored=new BitSet(width);
             if(block.has("font") && block.get("font").asInt()==3) {
                 int advance=block.get("advance").asInt();
-                boolean dialogue=key.equals("field_dialog") || key.startsWith("battle_") || key.equals("blender_message");
+                boolean dialogue=OcrEngine.hasWaitArrow(key);
                 for(int x=left;x+advance<=left+width;x+=advance)
-                    if(advance==8 && cursors.arrow(image,x,top) || dialogue && cursors.waitArrow(image,x,top,advance))ignored.set(x-left,x-left+advance);
+                    if(advance==8 && !BattleCursor.isBattleMenu(key) && cursors.arrow(image,x,top) ||
+                            dialogue && OcrEngine.waitArrow(image,x,top,advance))ignored.set(x-left,x-left+advance);
             }
             for(int y=top;y<top+height;y++)for(int x=left;x<left+width;x++) {
                 // Match the OCR sprite mask: its decorative icon border is not text.

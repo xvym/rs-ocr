@@ -1,6 +1,6 @@
 {
-  "geometryIndependentOfOcrSuccess" : true,
-  "regions" : 579,
+  "frozenDetectorEquivalent" : true,
   "images" : 456,
-  "frozenDetectorEquivalent" : true
+  "regions" : 579,
+  "geometryIndependentOfOcrSuccess" : true
 }

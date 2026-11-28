@@ -1,6 +1,18 @@
 # Keep corpus evidence hashes stable across Windows and Unix checkouts.
 /corpus/*.json text eol=lf
 /tools/*corpus*.mjs text eol=lf
+/tools/source_records.mjs text eol=lf
+/src/main/resources/ocr/fonts.json text eol=crlf
+/src/main/resources/ocr/expanded-fonts.json text eol=lf
+/corpus/visible-windows/*.json text eol=lf
+/tools/s6_visible_windows.mjs text eol=lf
+/tools/s6_variable_bindings.mjs text eol=lf
+/tools/s6_semantic_units.mjs text eol=lf
+/tools/s6_native_fields.mjs text eol=lf
+/tools/evaluate_visible_windows.mjs text eol=lf
+/tools/freeze_visible_window_reference.mjs text eol=lf
+/reports/s6-visible-windows/*.json text eol=lf
+/reports/s6-visible-windows/review.html text eol=lf
 /outputs/corpus-mapping/* -text
 /outputs/corpus-mapping/*.csv whitespace=cr-at-eol
 /corpus/acceptance/*.json -text

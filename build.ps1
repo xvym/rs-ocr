@@ -1,8 +1,9 @@
-param(
+﻿param(
     [string]$JavaHome = $env:JAVA_HOME,
     [string]$Maven = 'mvn',
     [string]$MavenRepository,
-    [switch]$Offline
+    [switch]$Offline,
+    [switch]$SkipTests
 )
 $ErrorActionPreference = 'Stop'
 Push-Location $PSScriptRoot
@@ -21,6 +22,7 @@ try {
     $env:JAVA_HOME = $JavaHome
     $arguments = @('-s', 'tools/maven-settings.xml', 'package')
     if ($Offline) { $arguments += '-o' }
+    if ($SkipTests) { $arguments += '-DskipTests' }
     if ($MavenRepository) { $arguments += "-Dmaven.repo.local=$MavenRepository" }
     & $Maven @arguments
     if ($LASTEXITCODE -ne 0) { throw '构建或回归检查失败。' }

@@ -35,13 +35,14 @@ def main():
     assert not evaluation['supplemental_missing_records'],'Reviewed supplemental regions disappeared.'
     equivalence=json.loads((REPORT/'font3-equivalence.json').read_text(encoding='utf-8'))
     assert equivalence['font_resource_sha256']==sha(ROOT/'src/main/resources/ocr/fonts.json')
+    assert equivalence['expanded_font_resource_sha256']==sha(ROOT/'src/main/resources/ocr/expanded-fonts.json')
     suite=ET.parse(ROOT/'target/surefire-reports/TEST-io.github.rsocr.OcrEngineTest.xml').getroot()
     assert int(suite.attrib['failures'])==0 and int(suite.attrib['errors'])==0
     with ZipFile(jar) as archive:
         forbidden=[n for n in archive.namelist() if n.endswith(('.gba','.sav')) or 'ground_truth' in n or 'testcase' in n]
         assert not forbidden,forbidden
         resources=[n for n in archive.namelist() if n.startswith('ocr/') and n.endswith('.json')]
-        assert sorted(resources)==['ocr/fonts.json','ocr/labels.json','ocr/regions.json','ocr/sprites.json']
+        assert sorted(resources)==['ocr/expanded-fonts.json','ocr/expanded-profiles.json','ocr/fonts.json','ocr/labels.json','ocr/regions.json','ocr/sprites.json']
         for name in resources:
             data=archive.read(name)
             assert data==(ROOT/'src/main/resources'/name).read_bytes(),f'Stale resource: {name}'

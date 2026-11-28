@@ -18,7 +18,9 @@ import java.util.concurrent.*;
 public final class S7RenderCheck {
     private static final ObjectMapper JSON=new ObjectMapper();
     public static void main(String[] args) throws Exception {
-        Path root=Path.of(args[0]).toAbsolutePath(),out=root.resolve("reports/s7-integration");Files.createDirectories(out);
+        Path root=Path.of(args[0]).toAbsolutePath();
+        Path out=args.length>1?Path.of(args[1]).toAbsolutePath():root.resolve("reports/s7-integration");
+        Files.createDirectories(out);
         var reference=JSON.readTree(root.resolve("reports/s3-acceptance/reference.json").toFile());var engine=new OcrEngine(JSON);var translation=new TranslationEngine(JSON);var session=new TranslationSession(translation);var presentation=new Presentation(JSON);var painter=new TranslationPresentation();var layout=new LiveLayout(JSON);
         var all=new LinkedHashMap<String,List<Presentation.Panel>>();var images=new HashMap<String,BufferedImage>();var samples=Set.of("GBA-001","GBA-019","GBA-027","GBA-090","GBA-129","GBA-304","GBA-305","NGC-029","NGC-053","NGC-124");
         int panels=0,translated=0,blocks=0;var trace=new ArrayList<Map<String,Object>>();
@@ -33,9 +35,13 @@ public final class S7RenderCheck {
         var complete=new CompletableFuture<Void>();var smallest=new double[]{12};
         Platform.startup(()->{try{
             for(var entry:all.entrySet()) {
-                for(var p:entry.getValue())for(var b:p.translations()) {
-                    var text=ResultCanvas.textLayout(b.text(),b.box().width(),b.box().height());smallest[0]=Math.min(smallest[0],text.fontSize());
-                    if(!String.join("",text.lines()).equals(b.text().replace("\n","")))throw new AssertionError("Lost Chinese characters in wrapping");
+                for(var p:entry.getValue()) {
+                    var layouts=ResultCanvas.translationLayout(p);
+                    for(var placed:layouts)smallest[0]=Math.min(smallest[0],placed.text().fontSize());
+                    var original=p.translations().stream().flatMap(block->block.text().lines()).filter(line->!line.isBlank());
+                    var rendered=layouts.stream().flatMap(placed->placed.text().lines().stream());
+                    if(!String.join("",original.toList()).equals(String.join("",rendered.toList())))
+                        throw new AssertionError("Lost Chinese characters in wrapping: "+entry.getKey()+" "+p.key());
                 }
                 var canvas=new ResultCanvas(false);canvas.show(null,entry.getValue(),"");var pane=new StackPane(canvas);new Scene(pane,960,640);pane.resize(960,640);pane.applyCss();pane.layout();pane.snapshot(null,null);
                 if(samples.contains(entry.getKey()))save(out.resolve(entry.getKey()+".png"),entry.getValue(),images.get(entry.getKey()));

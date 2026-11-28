@@ -1,0 +1,926 @@
+[
+  {
+    "qid": "rs.common.battle_strings.BattleText_PreventEscape",
+    "type": "battle_message",
+    "raw": "やせいの ソーナンスの　かげふみで\nにげられない！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_MadeAsleep",
+    "type": "battle_message",
+    "raw": "やせいの キノココの　ほうしで\nミズゴロウは　ねむってしまった！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_Poisoned2",
+    "type": "battle_message",
+    "raw": "やせいの キノココの　ほうしで\nミズゴロウは　どくをあびた！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_Burned2",
+    "type": "battle_message",
+    "raw": "やせいの マグマッグの　ほのおのからだで\nミズゴロウは　やけどをおった！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_Frozen2",
+    "type": "battle_message",
+    "raw": "やせいの キノココの　ほうしで\nミズゴロウは　こおりづけになった！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_Paralyzed2",
+    "type": "battle_message",
+    "raw": "ミズゴロウは\nやせいの ピカチュウの　せいでんきで",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_Paralyzed2",
+    "type": "battle_message",
+    "raw": "やせいの ピカチュウの　せいでんきで\nまひして　わざが　でにくくなった！",
+    "position": 1,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_RainMade",
+    "type": "battle_message",
+    "raw": "やせいの カイオーガの　あめふらしで\nあめが　ふりはじめた！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_SpeedRisen",
+    "type": "battle_message",
+    "raw": "やせいの テッカニンは　かそくで\nすばやさが　あがった！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_CutsAttack",
+    "type": "battle_message",
+    "raw": "やせいの グラエナの　いかくで\nミズゴロウの　こうげきりょくが　さがった！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_PreventedStatLoss",
+    "type": "battle_message",
+    "raw": "やせいの メタグロスは　クリアボディで\nのうりょくが　さがらない！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_BlocksOther2",
+    "type": "battle_message",
+    "raw": "やせいの ゴースは　ふゆうで\nじしんを　うけない！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_WhipSandstorm",
+    "type": "battle_message",
+    "raw": "やせいの バンギラスの　すなおこしで\nすなあらしに　なった！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_SunIntensified",
+    "type": "battle_message",
+    "raw": "やせいの グラードンの　ひでりで\nひざしが　つよくなった！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_MadeIneffective2",
+    "type": "battle_message",
+    "raw": "やせいの キノココの　ほうしで\nうまく　きまらなかった！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.common.battle_strings.BattleText_NoEffectOn",
+    "type": "battle_message",
+    "raw": "やせいの キノココの　ほうしは\nミズゴロウに　きかなかった！",
+    "position": 0,
+    "scope": "synthetic template reachability check; not an assertion that this species/ability/event combination occurs in game"
+  },
+  {
+    "qid": "rs.script.MauvilleCity.MauvilleCity_Text_165F38",
+    "type": "battle_message",
+    "raw": "ミツル『‥‥　‥‥　‥‥　‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MauvilleCity.MauvilleCity_Text_165F38",
+    "type": "battle_message",
+    "raw": "‥‥　‥‥　‥‥　‥‥",
+    "position": 1,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MauvilleCity.MauvilleCity_Text_165F38",
+    "type": "battle_message",
+    "raw": "ぼくの　まけ　です‥‥",
+    "position": 2,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LilycoveCity.LilycoveCity_Text_1680E4",
+    "type": "battle_message",
+    "raw": "ふうん‥‥\nかなり　そだててるんだな",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LilycoveCity.LilycoveCity_Text_1680E4",
+    "type": "battle_message",
+    "raw": "ちょっと　くやしいな\nトレーナーとしては　オレの　ほうが",
+    "position": 1,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LilycoveCity.LilycoveCity_Text_1680E4",
+    "type": "battle_message",
+    "raw": "トレーナーとしては　オレの　ほうが\nセンパイ　だったのに‥‥",
+    "position": 2,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.DewfordTown_Gym.DewfordTown_Gym_Text_174F7A",
+    "type": "battle_message",
+    "raw": "ちからぶそく　だった‥‥！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.DewfordTown_Gym.DewfordTown_Gym_Text_175009",
+    "type": "battle_message",
+    "raw": "まさか‥‥\nこんなに　かんたんに　やられるなんて",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.DewfordTown_Gym.DewfordTown_Gym_Text_175104",
+    "type": "battle_message",
+    "raw": "わぁーーーん！\nまけたーーーっ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.DewfordTown_Gym.DewfordTown_Gym_Text_175246",
+    "type": "battle_message",
+    "raw": "ううーん　よそう　していたより\nキミは　ビッグウェーブ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.DewfordTown_Gym.DewfordTown_Gym_Text_175246",
+    "type": "battle_message",
+    "raw": "わかった！\nこの　バッジを　もっていきな！",
+    "position": 1,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LavaridgeTown_Gym_1F.LavaridgeTown_Gym_1F_Text_17644F",
+    "type": "battle_message",
+    "raw": "あせが　めに　しみるぜ‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LavaridgeTown_Gym_1F.LavaridgeTown_Gym_1F_Text_176516",
+    "type": "battle_message",
+    "raw": "アスナさんに　まけてしまえーっ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LavaridgeTown_Gym_1F.LavaridgeTown_Gym_1F_Text_17663F",
+    "type": "battle_message",
+    "raw": "ひあそびは　けがのもと　だったか‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LavaridgeTown_Gym_1F.LavaridgeTown_Gym_1F_Text_1766FE",
+    "type": "battle_message",
+    "raw": "もえかたが　たりなかったか‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LavaridgeTown_Gym_1F.LavaridgeTown_Gym_1F_Text_1767A6",
+    "type": "battle_message",
+    "raw": "なんて　つよいの！？",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LavaridgeTown_Gym_1F.LavaridgeTown_Gym_1F_Text_176960",
+    "type": "battle_message",
+    "raw": "くう‥‥\nかたに　ちから　はいっちゃって‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LavaridgeTown_Gym_1F.LavaridgeTown_Gym_1F_Text_176960",
+    "type": "battle_message",
+    "raw": "あたし‥‥\nジムリーダーに　なりたて　だからって",
+    "position": 1,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LavaridgeTown_Gym_1F.LavaridgeTown_Gym_1F_Text_176960",
+    "type": "battle_message",
+    "raw": "ジムリーダーに　なりたて　だからって\nちょっと　むり　していたのかな‥‥",
+    "position": 2,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LavaridgeTown_Gym_1F.LavaridgeTown_Gym_1F_Text_176960",
+    "type": "battle_message",
+    "raw": "やっぱ　じぶんらしく　でないと\nいっしょに　たたかってくれる",
+    "position": 3,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LavaridgeTown_Gym_1F.LavaridgeTown_Gym_1F_Text_176960",
+    "type": "battle_message",
+    "raw": "いっしょに　たたかってくれる\nポケモンも　こまっちゃうよね！",
+    "position": 4,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.LavaridgeTown_Gym_1F.LavaridgeTown_Gym_1F_Text_176960",
+    "type": "battle_message",
+    "raw": "それを　おしえてくれた\nあなたに　これ　あげる！",
+    "position": 5,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17AE11",
+    "type": "battle_message",
+    "raw": "すばらしい　しょうぶ　だった‥‥！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17AF98",
+    "type": "battle_message",
+    "raw": "のうりょくは　さがらなかったけど\nそれでも　かてなかった‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17B0F7",
+    "type": "battle_message",
+    "raw": "かいふく　しきれなかった‥‥\nすごい　こうげきりょく　だ‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17B2C0",
+    "type": "battle_message",
+    "raw": "きみの　つよさは　ほんものだ‥‥！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17B454",
+    "type": "battle_message",
+    "raw": "あなたの　ほうが　いちまい　うわてね‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17B5CB",
+    "type": "battle_message",
+    "raw": "まもりきれなかった‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.PetalburgCity_Gym.PetalburgCity_Gym_Text_17B732",
+    "type": "battle_message",
+    "raw": "ぜんりょくを　だしたのに‥‥！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SlateportCity_OceanicMuseum_2F.SlateportCity_OceanicMuseum_2F_Text_17EE4E",
+    "type": "battle_message",
+    "raw": "うわー！\nこどもに　やられちまった！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SlateportCity_OceanicMuseum_2F.SlateportCity_OceanicMuseum_2F_Text_17EED6",
+    "type": "battle_message",
+    "raw": "なんだと！\nおれも　まけてしまった！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MauvilleCity_Gym.MauvilleCity_Gym_Text_180997",
+    "type": "battle_message",
+    "raw": "しびれる　たたかい　だったぜ‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MauvilleCity_Gym.MauvilleCity_Gym_Text_180A42",
+    "type": "battle_message",
+    "raw": "キュ　キュイィィィン‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MauvilleCity_Gym.MauvilleCity_Gym_Text_180B06",
+    "type": "battle_message",
+    "raw": "まけると　たのしくないよ",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MauvilleCity_Gym.MauvilleCity_Gym_Text_180B93",
+    "type": "battle_message",
+    "raw": "あなたの　つよさに　しびれたわ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MauvilleCity_Gym.MauvilleCity_Gym_Text_180D64",
+    "type": "battle_message",
+    "raw": "わっはははは！　わしの　まけじゃ！\nおまえさんには　しびれた　わい",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MauvilleCity_Gym.MauvilleCity_Gym_Text_180D64",
+    "type": "battle_message",
+    "raw": "おまえさんには　しびれた　わい\nこの　バッジ　もっていくが　いいぞ！",
+    "position": 1,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.RustboroCity_Gym.RustboroCity_Gym_Text_183DDD",
+    "type": "battle_message",
+    "raw": "じつりょくが　ちがいすぎた‥‥！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.RustboroCity_Gym.RustboroCity_Gym_Text_183E78",
+    "type": "battle_message",
+    "raw": "すごい　じつりょくだ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.RustboroCity_Gym.RustboroCity_Gym_Text_183FC4",
+    "type": "battle_message",
+    "raw": "わたくし　まけたのね‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.RustboroCity_Gym.RustboroCity_Gym_Text_183FC4",
+    "type": "battle_message",
+    "raw": "もっと　おおくの　ことを\nまなぶ　ひつようが　あるみたい‥‥",
+    "position": 1,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.RustboroCity_Gym.RustboroCity_Gym_Text_183FC4",
+    "type": "battle_message",
+    "raw": "わかりましたわ",
+    "position": 2,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.RustboroCity_Gym.RustboroCity_Gym_Text_183FC4",
+    "type": "battle_message",
+    "raw": "ポケモンリーグの　きまりでは\nジムリーダーに　かった　トレーナーに",
+    "position": 3,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.RustboroCity_Gym.RustboroCity_Gym_Text_183FC4",
+    "type": "battle_message",
+    "raw": "ジムリーダーに　かった　トレーナーに\nこれを　わたすことに　なっています",
+    "position": 4,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.RustboroCity_Gym.RustboroCity_Gym_Text_183FC4",
+    "type": "battle_message",
+    "raw": "どうぞ　ポケモンリーグ　こうにんの\nストーンバッジ　うけとって　ください",
+    "position": 5,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.FortreeCity_Gym.FortreeCity_Gym_Text_1859EA",
+    "type": "battle_message",
+    "raw": "きみ‥‥　つよいんだな‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.FortreeCity_Gym.FortreeCity_Gym_Text_185AEC",
+    "type": "battle_message",
+    "raw": "オレには　にが　おもすぎたか‥‥！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.FortreeCity_Gym.FortreeCity_Gym_Text_185BEB",
+    "type": "battle_message",
+    "raw": "ナギさん‥‥　まけました‥‥！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.FortreeCity_Gym.FortreeCity_Gym_Text_185C7C",
+    "type": "battle_message",
+    "raw": "たおされ　ちゃった‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.FortreeCity_Gym.FortreeCity_Gym_Text_185DBA",
+    "type": "battle_message",
+    "raw": "わたしより　かれいに\nポケモンを　たたかわせる　ひと‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.FortreeCity_Gym.FortreeCity_Gym_Text_185DBA",
+    "type": "battle_message",
+    "raw": "ポケモンを　たたかわせる　ひと‥‥\nはじめて　であいました‥‥",
+    "position": 1,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.FortreeCity_Gym.FortreeCity_Gym_Text_185DBA",
+    "type": "battle_message",
+    "raw": "その　じつりょくを　みとめ\nこの　ジムバッジを　おわたしします！",
+    "position": 2,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MossdeepCity_Gym.MossdeepCity_Gym_Text_18C9BA",
+    "type": "battle_message",
+    "raw": "まけたか！\nオレも　きたえ　なおさねばっ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MossdeepCity_Gym.MossdeepCity_Gym_Text_18CA28",
+    "type": "battle_message",
+    "raw": "すばらしい　さいのうの　もちぬしだ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MossdeepCity_Gym.MossdeepCity_Gym_Text_18CB46",
+    "type": "battle_message",
+    "raw": "ポケモン　しょうぶも\nちょうし　わりーっ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MossdeepCity_Gym.MossdeepCity_Gym_Text_18CC83",
+    "type": "battle_message",
+    "raw": "あなたは　さらに　つよすぎた！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MossdeepCity_Gym.MossdeepCity_Gym_Text_18CD66",
+    "type": "battle_message",
+    "raw": "まいりました‥‥！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MossdeepCity_Gym.MossdeepCity_Gym_Text_18CE47",
+    "type": "battle_message",
+    "raw": "すばらしい　みちのり　だわ‥‥！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MossdeepCity_Gym.MossdeepCity_Gym_Text_18D077",
+    "type": "battle_message",
+    "raw": "フウ『ぼっ　ぼくたちの\nラン『コンビネーションが‥‥！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.MossdeepCity_Gym.MossdeepCity_Gym_Text_18D077",
+    "type": "battle_message",
+    "raw": "フウ『やぶれた　からには　しかたない\nラン『まけを　みとめて　これを　あげるヨ！",
+    "position": 1,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_B1F_Text_18EACF",
+    "type": "battle_message",
+    "raw": "ミクリさま　ごめんね‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_B1F_Text_18EB81",
+    "type": "battle_message",
+    "raw": "つよい　じゃない！！\nかわいい　みために　だまされたわ",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_B1F_Text_18EC5E",
+    "type": "battle_message",
+    "raw": "たたかう　すがたの\nうつくしさで　まけましたわ‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_B1F_Text_18ED18",
+    "type": "battle_message",
+    "raw": "なんだ\nつよいんだ",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_B1F_Text_18EDE8",
+    "type": "battle_message",
+    "raw": "なんて　レベルの　たかい‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_B1F_Text_18EEDC",
+    "type": "battle_message",
+    "raw": "たおされちゃった‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_B1F_Text_18EFB8",
+    "type": "battle_message",
+    "raw": "ちょっとー！？",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_B1F_Text_18F07F",
+    "type": "battle_message",
+    "raw": "あっ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_1F_Text_18F282",
+    "type": "battle_message",
+    "raw": "すばらしい",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_1F_Text_18F282",
+    "type": "battle_message",
+    "raw": "きみが　ほんとうに　すばらしい\nポケモン　トレーナーだと　わかった",
+    "position": 1,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_1F_Text_18F282",
+    "type": "battle_message",
+    "raw": "そんな　きみと　きみの　ポケモンに\nであえたことを　よろこびたい",
+    "position": 2,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_1F_Text_18F282",
+    "type": "battle_message",
+    "raw": "この　レインバッジは\nそんな　きみに　ふさわしい",
+    "position": 3,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.SootopolisCity_Gym_1F.SootopolisCity_Gym_1F_Text_18F282",
+    "type": "battle_message",
+    "raw": "そんな　きみに　ふさわしい\nさあ　うけとるが　いい",
+    "position": 4,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.EverGrandeCity_SidneysRoom.EverGrandeCity_SidneysRoom_Text_190823",
+    "type": "battle_message",
+    "raw": "おやおや　まけちまったよ\nまっ　たのしんだから　いいんだけどよ",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.EverGrandeCity_PhoebesRoom.EverGrandeCity_PhoebesRoom_Text_190A0C",
+    "type": "battle_message",
+    "raw": "あーあ\nまけちゃった",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.EverGrandeCity_GlaciasRoom.EverGrandeCity_GlaciasRoom_Text_190C01",
+    "type": "battle_message",
+    "raw": "あなたと　ポケモンの\nたましいの　あつさ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.EverGrandeCity_GlaciasRoom.EverGrandeCity_GlaciasRoom_Text_190C01",
+    "type": "battle_message",
+    "raw": "それは　なによりも　あつく\nわたくしの　こおりの　わざが",
+    "position": 1,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.EverGrandeCity_GlaciasRoom.EverGrandeCity_GlaciasRoom_Text_190C01",
+    "type": "battle_message",
+    "raw": "わたくしの　こおりの　わざが\nつうじる　ものでは　なかったのですね",
+    "position": 2,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.EverGrandeCity_DrakesRoom.EverGrandeCity_DrakesRoom_Text_190E42",
+    "type": "battle_message",
+    "raw": "みごと！　というべきだな！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.VictoryRoad_1F.VictoryRoad_1F_Text_197B1A",
+    "type": "battle_message",
+    "raw": "ここで　おわったか‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.VictoryRoad_1F.VictoryRoad_1F_Text_197BE1",
+    "type": "battle_message",
+    "raw": "まさか‥‥\nまけたのか‥‥？",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.VictoryRoad_1F.VictoryRoad_1F_Text_197C8D",
+    "type": "battle_message",
+    "raw": "すばらしい　たたかいかた　ね‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.VictoryRoad_B1F.VictoryRoad_B1F_Text_197D42",
+    "type": "battle_message",
+    "raw": "なにも　できなかった‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.VictoryRoad_B1F.VictoryRoad_B1F_Text_197DE8",
+    "type": "battle_message",
+    "raw": "しんらい　かんけい　バッチリね！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.VictoryRoad_B1F.VictoryRoad_B1F_Text_197EA6",
+    "type": "battle_message",
+    "raw": "その　ちょうし！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.VictoryRoad_B2F.VictoryRoad_B2F_Text_197F46",
+    "type": "battle_message",
+    "raw": "おれの　かぞく　より　つよい！？\nそんなことって　あるのか！？　",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.VictoryRoad_B2F.VictoryRoad_B2F_Text_19802B",
+    "type": "battle_message",
+    "raw": "たしかに　つよい！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.VictoryRoad_B2F.VictoryRoad_B2F_Text_1980AD",
+    "type": "battle_message",
+    "raw": "ぜんぜん　へばってないわ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.VictoryRoad_B2F.VictoryRoad_B2F_Text_1981A3",
+    "type": "battle_message",
+    "raw": "あなたの　ほうが　うえね！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.AbandonedShip_Corridors_1F.AbandonedShip_Corridors_1F_Text_198479",
+    "type": "battle_message",
+    "raw": "うわぁ　つよーい！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.AbandonedShip_Corridors_B1F.AbandonedShip_Corridors_B1F_Text_DuncanDefeat",
+    "type": "battle_message",
+    "raw": "こりゃ　まいった",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.AbandonedShip_Rooms2_1F.AbandonedShip_Rooms2_1F_Text_1987FE",
+    "type": "battle_message",
+    "raw": "フミ『ぼくたち　ふたりの　ちからでも\nかてなかったのか‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.AbandonedShip_Rooms2_1F.AbandonedShip_Rooms2_1F_Text_198916",
+    "type": "battle_message",
+    "raw": "アヤ『つよいんだ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.AbandonedShip_Rooms2_1F.AbandonedShip_Rooms2_1F_Text_198A53",
+    "type": "battle_message",
+    "raw": "フミ『あいかわらず　つよいな！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.AbandonedShip_Rooms2_1F.AbandonedShip_Rooms2_1F_Text_198BCF",
+    "type": "battle_message",
+    "raw": "アヤ『また　まけちゃった‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle1.Route110_TrickHousePuzzle1_Text_19CB93",
+    "type": "battle_message",
+    "raw": "ほんき　ださないでよー！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle1.Route110_TrickHousePuzzle1_Text_19CC06",
+    "type": "battle_message",
+    "raw": "おまけに　まけちゃった‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle1.Route110_TrickHousePuzzle1_Text_19CC86",
+    "type": "battle_message",
+    "raw": "きを　とられていたら\nまけちゃったわ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle2.Route110_TrickHousePuzzle2_Text_19CD66",
+    "type": "battle_message",
+    "raw": "しょうぶ　してたら\nよけい　わかんなくなった！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle2.Route110_TrickHousePuzzle2_Text_19CDF0",
+    "type": "battle_message",
+    "raw": "ポケモンしょうぶも\nそんなに　つよいの？",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle2.Route110_TrickHousePuzzle2_Text_19CE98",
+    "type": "battle_message",
+    "raw": "ポケモンしょうぶは\nけんきゅう　ぶそく　だったわーっ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle3.Route110_TrickHousePuzzle3_Text_19CF9D",
+    "type": "battle_message",
+    "raw": "ぼくが　こまってるのに\nダメおしで　かつなんて　ひどいよー！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle3.Route110_TrickHousePuzzle3_Text_19D065",
+    "type": "battle_message",
+    "raw": "ひっ　ひどいわ‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle3.Route110_TrickHousePuzzle3_Text_19D0F0",
+    "type": "battle_message",
+    "raw": "いったい　なぜ\nわしは　まけて　しまったんだろう‥‥？",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle4.Route110_TrickHousePuzzle4_Text_19D21F",
+    "type": "battle_message",
+    "raw": "まけちゃった　けど　やっぱり\nしょうぶが　いちばん　たのしい！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle4.Route110_TrickHousePuzzle4_Text_19D2D1",
+    "type": "battle_message",
+    "raw": "いわが　おせても\nパズルが　とけない‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle4.Route110_TrickHousePuzzle4_Text_19D380",
+    "type": "battle_message",
+    "raw": "ああっ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle6.Route110_TrickHousePuzzle6_Text_19DCC6",
+    "type": "battle_message",
+    "raw": "つよい　トレーナーを　はっけん！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle6.Route110_TrickHousePuzzle6_Text_19DD83",
+    "type": "battle_message",
+    "raw": "わわっ　しまった！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle6.Route110_TrickHousePuzzle6_Text_19DDFE",
+    "type": "battle_message",
+    "raw": "くーるくる　くーるくる\nおれは　もう　ダメだ‥‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle7.Route110_TrickHousePuzzle7_Text_19DF4B",
+    "type": "battle_message",
+    "raw": "ひえー\nなんで　そんなに　つよいの？",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle7.Route110_TrickHousePuzzle7_Text_19DFF2",
+    "type": "battle_message",
+    "raw": "まけた‥‥！\nえんぎが　わるいわ‥‥！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle7.Route110_TrickHousePuzzle7_Text_19E098",
+    "type": "battle_message",
+    "raw": "あら！\nじゃあ　おさきに　どうぞ！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle8.Route110_TrickHousePuzzle8_Text_19E1A1",
+    "type": "battle_message",
+    "raw": "つまり　キミも\nすごいって　ことだよな‥",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle8.Route110_TrickHousePuzzle8_Text_19E22C",
+    "type": "battle_message",
+    "raw": "そんな　わたしが\nまけるなんて‥‥！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  },
+  {
+    "qid": "rs.script.Route110_TrickHousePuzzle8.Route110_TrickHousePuzzle8_Text_19E2C1",
+    "type": "battle_message",
+    "raw": "なるほど‥‥\nすばらしい　センスですね！",
+    "position": 0,
+    "scope": "sourceSymbol Defeat candidate; verify native trainerbattle argument before publication"
+  }
+]

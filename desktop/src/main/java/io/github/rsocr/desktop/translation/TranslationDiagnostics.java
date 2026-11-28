@@ -14,8 +14,20 @@ public final class TranslationDiagnostics {
             case "current_variable_binding_not_verified" -> new Explanation("已登记变量模板，但当前文本未能完成匹配、变量校验或规则族校验。","核对句子是否显示完整，以及姓名、招式、数值和换行是否识别正确；原文正确时需检查模板绑定。");
             case "required_variable_not_yet_visible" -> new Explanation("译文所需的变量尚未出现在当前可见文本中。","等待文字显示完整；不要用其他画面的值补齐。");
             case "incomplete_visible_semantic_unit" -> new Explanation("当前可见文本不足以对应已登记的完整语义单元。","等待文字显示完整；若画面本就只显示这一段，需要补充该可见片段的对应规则。");
+            case "original_dialogue_window_unresolved" -> new Explanation("已定位原脚本，但尚未核实能用于当前可见行的原译文片段。","核对匹配来源、分页和变量；识别无误时，不必重拍同一屏。");
+            case "original_dialogue_scroll_context_required" -> new Explanation("这句话的其余文字或变量需要在滚动时确认。","保持识别，继续到本句滚动完成。若从中途开始识别，请补录本句开头。");
+            case "original_dialogue_player_required" -> new Explanation("已找到原译文，但还不能确认其中的玩家名。","等待姓名滚入画面，或在翻译设置中填写玩家名。");
+            case "original_dialogue_known_partial" -> new Explanation("已核对该段脚本，当前可见行只剩已出现语义单元的一部分。","可回看该句完整显示时的译文。");
+            case "original_dialogue_previous_tail" -> new Explanation("滚动后的上行是上一句的尾巴，译文区使用它的空间显示当前句子。","识别记录仍保留完整原文。");
+            case "original_dialogue_reviewed_retention" -> new Explanation("已核对该段脚本，这几行缺少可直接引用的对应原译文。","当前保留日文。");
+            case "original_dialogue_start_context_required" -> new Explanation("当前短句或停顿缺少足够的脚本识别信息。","请从前一屏连续识别。");
+            case "original_dialogue_source_ambiguous" -> new Explanation("当前可见内容命中多个脚本，适用脚本尚未提供一致的原译文。","核对游戏版本，或从上一屏连续识别。");
+            case "original_dialogue_game_missing" -> new Explanation("当前仅有一作的匹配证据。","在翻译设置中选择实际使用的游戏版本。");
+            case "item_name_not_in_lexicon" -> new Explanation("已匹配获得道具的原句模板，但当前显示的道具名缺少唯一的原译名。","核对道具名的识别结果。原文无误时，检查该道具的原始词条及游戏版本。");
+            case "item_pocket_not_in_lexicon" -> new Explanation("已匹配放入口袋的原句模板，但当前显示的口袋名无法对应到已核对的类别。","核对画面第二行和口袋名的识别结果。");
+            case "acquisition_player_not_verified", "acquisition_binding_not_verified" -> new Explanation("已匹配道具提示模板，但当前画面的变量无法统一核实。","核对玩家名、道具名和口袋名是否显示完整并识别正确。");
             case "original_rsc_context_required" -> new Explanation("找到词条，但现有中文结果不唯一，或仍含未处理的控制符。","核对游戏版本和字段类别，再检查该词条的原中文候选及打印规则。");
-            case "original_source_record_conflict" -> new Explanation("已命中完整原文，但有多个不同的适用原译文。","核对当前游戏和同一画面的名称等字段；无法唯一确定时继续保留日文。");
+            case "original_source_record_conflict" -> new Explanation("已命中完整原文，但有多个不同的适用原译文。","可从前一屏连续识别，或核对当前游戏和画面字段；仍无法唯一确定时保留日文。");
             case "original_source_game_missing" -> new Explanation("完整原文已登记，但未指定游戏时缺少两作一致的对应。","请选择当前实际使用的红宝石或蓝宝石版本。");
             case "original_game_or_wording_conflict" -> new Explanation("当前游戏版本缺少一致的原译文引用，或引用存在措辞冲突。","确认红宝石／蓝宝石选择是否正确；版本正确时需核对引用来源。");
             case "original_semantic_output_conflict" -> new Explanation("语义单元已有登记，但当前游戏下未取得唯一的原中文结果。","核对游戏版本；若仍失败，需要检查该语义单元的中文引用。");
@@ -54,6 +66,8 @@ public final class TranslationDiagnostics {
                     .append("\n实际查找：").append(result.unit().searchText()).append("\n字段类别：").append(Objects.toString(result.unit().kind(),"未限定"))
                     .append("\n下一步：").append(explanation.action()).append("\n");
                 for(var hint:engine.diagnosticHints(result,region.key().split("\\|",2)[0],frame.game()))text.append("核对线索：").append(hint).append("\n");
+                if(Objects.toString(result.reason(),"").startsWith("original_dialogue_")&&!result.sourceQids().isEmpty())
+                    text.append("脚本候选：").append(String.join("、",result.sourceQids())).append("\n");
                 if(result.ruleId()!=null)text.append("规则编号：").append(result.ruleId()).append("\n");
                 text.append("原因代码：").append(result.reason()).append("\n");
             }
